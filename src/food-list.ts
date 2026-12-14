@@ -36,6 +36,7 @@ export interface FoodList {
 
 const BUILT_IN: { id: PickCategory; label: string }[] = [
   { id: 'food', label: 'Food' },
+  { id: 'fancy', label: 'Fancy' },
   { id: 'dessert', label: 'Dessert' },
   { id: 'drinks', label: 'Drinks' },
   { id: 'bars', label: 'Bars' },
@@ -50,6 +51,7 @@ const PHONE_FIRST = 5;
 
 const EMPTY: Record<PickCategory, string> = {
   food: 'No places to eat found nearby.',
+  fancy: 'No fancy picks ($60–100 per person) near this station yet.',
   dessert: 'No dessert picks near this station yet.',
   drinks: 'No bubble tea or coffee picks near this station yet.',
   bars: 'No bar picks near this station yet.',
@@ -96,7 +98,10 @@ export function createFoodList(): FoodList {
   new ResizeObserver(markOverflow).observe(list);
 
   function drawTabs(): void {
-    const all = [...BUILT_IN, ...extras];
+    // Few stations have fancy places, so that tab only shows where there are some.
+    const all = [...BUILT_IN, ...extras].filter(
+      (t) => t.id !== 'fancy' || tab === 'fancy' || filterPicks(picks, 'fancy').length > 0,
+    );
     tabsEl!.replaceChildren(
       ...all.map((t) => {
         const b = document.createElement('button');

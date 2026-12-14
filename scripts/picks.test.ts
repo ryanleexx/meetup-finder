@@ -39,6 +39,7 @@ describe('typicalSpend', () => {
     expect(typicalSpend('$100+')).toBe(100);
     expect(typicalSpend(undefined)).toBeNull();
     expect(typicalSpend('$40–80')! <= MAX_SPEND).toBe(true);
+    expect(typicalSpend('$60–100')! > MAX_SPEND).toBe(true);
     expect(typicalSpend('$50–80')! > MAX_SPEND).toBe(true);
   });
 });

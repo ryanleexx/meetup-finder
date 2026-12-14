@@ -26,8 +26,10 @@ export const STATIONS_PATH = 'public/data/stations.json';
 export const CACHE_DIR = 'data/raw/picks';
 export const OUT_PATH = 'public/data/picks.json';
 export const MAX_WALK = 10;
-/** Places whose typical spend per person is more than this are left out. */
+/** Places whose typical spend per person is more than this go in the Fancy tab. */
 export const MAX_SPEND = 60;
+/** Places whose typical spend per person is more than this are left out. */
+export const MAX_FANCY = 100;
 
 /** Typical spend per person: the middle of a "$20–30" range, or the "$100+" floor. */
 export function typicalSpend(cost: string | undefined): number | null {
@@ -158,7 +160,7 @@ export function judge(p: SourcePlace, g: GoogleMatch | null): Verdict {
   return 'kept';
 }
 
-const CAT_ORDER: PickCategory[] = ['food', 'dessert', 'drinks', 'bars'];
+const CAT_ORDER: PickCategory[] = ['food', 'fancy', 'dessert', 'drinks', 'bars'];
 
 export function buildPicks(
   source: SourceFile,
@@ -170,7 +172,9 @@ export function buildPicks(
   const spots: { lat: number; lng: number }[] = [];
   const dropped: [string, Verdict][] = [];
   for (const p of source.places) {
-    if ((typicalSpend(p.cost) ?? 0) > MAX_SPEND) {
+    const spend = typicalSpend(p.cost) ?? 0;
+    // "$100+" is open-ended, so it counts as over $100.
+    if (spend > MAX_FANCY || (spend >= MAX_FANCY && p.cost?.endsWith('+'))) {
       dropped.push([p.name, 'too pricey']);
       continue;
     }
@@ -184,6 +188,7 @@ export function buildPicks(
     }
     const { lat, lng, ...rest } = p;
     const pick: Pick = { ...rest, maps: g?.maps ?? p.maps ?? mapsSearchUrl(p) };
+    if (spend > MAX_SPEND) pick.cat = 'fancy';
     if (g?.rating !== undefined && (g.reviews ?? 0) > 0) {
       pick.rating = g.rating;
       pick.reviews = g.reviews;
