@@ -48,7 +48,7 @@ async function expectFoodFor(page: Page, stationId: string, stationName: string)
     await expect(items.getByTestId('food-name')).toHaveText(picks.map((p) => p.name));
     await expect(items.getByTestId('food-walk')).toHaveText(picks.map((p) => `${p.walk} min walk`));
     await expect(items.getByTestId('food-try')).toHaveText(picks.map((p) => `Try ${p.try}`));
-    await expect(items.getByTestId('food-cost')).toHaveText(picks.map((p) => `${p.price} · ${p.cost} pp`));
+    await expect(items.getByTestId('food-cost')).toHaveText(picks.map((p) => [p.price, p.cost && `${p.cost} pp`].filter(Boolean).join(' · ')));
   } else {
     const places = FOOD.stations[stationId];
     expect(places.length, `${stationId} has places in food.json`).toBeGreaterThan(0);
@@ -131,12 +131,11 @@ test('food: switching between the top 3 updates the list', async ({ page }) => {
 });
 
 test('food: a tab with no places says so', async ({ page }) => {
-  expect(picksOf('caldecott', 'dessert')).toEqual([]);
+  expect(picksOf('caldecott', 'bars')).toEqual([]);
   await findFor(page, ['Woodlands', 'Novena']);
   await expect(meetStation(page)).toHaveText('Caldecott');
-  await expectFoodFor(page, 'caldecott', 'Caldecott');
-  await page.getByTestId('food-tab-dessert').click();
-  await expect(page.getByTestId('food-empty')).toHaveText('No dessert picks near this station yet.');
+  await page.getByTestId('food-tab-bars').click();
+  await expect(page.getByTestId('food-empty')).toHaveText('No bar picks near this station yet.');
   await expect(page.getByTestId('food-empty')).toBeVisible();
   await expect(page.getByTestId('food-item')).toHaveCount(0);
 
@@ -146,9 +145,9 @@ test('food: a tab with no places says so', async ({ page }) => {
   await page.getByTestId('add-friend').click();
   await pickStart(page, 2, 'Bedok');
   await pressFind(page);
-  // The chosen tab stays: Farrer Park has a dessert pick.
-  await expect(page.getByTestId('food-tab-dessert')).toHaveAttribute('aria-selected', 'true');
-  await expect(page.getByTestId('food-name')).toHaveText(picksOf('farrer-park', 'dessert').map((p) => p.name));
+  // The chosen tab stays: Farrer Park has a bar pick.
+  await expect(page.getByTestId('food-tab-bars')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.getByTestId('food-name')).toHaveText(picksOf('farrer-park', 'bars').map((p) => p.name));
   await expect(page.getByTestId('food-empty')).toHaveCount(0);
   await page.getByTestId('food-tab-food').click();
   await expectFoodFor(page, 'farrer-park', 'Farrer Park');

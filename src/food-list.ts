@@ -10,7 +10,7 @@
 // results. It stays hidden until the first result.
 import './food.css';
 import { foodFor, kindLabel, walkText } from './lib/food';
-import { cuisinesOf, filterPicks, picksFor, ratingText, type NearPick } from './lib/picks';
+import { cuisinesOf, filterPicks, picksFor, ratingText, todayText, weekText, type NearPick } from './lib/picks';
 import type { PickCategory } from './lib/types';
 
 export interface Station {
@@ -37,7 +37,7 @@ export interface FoodList {
 const BUILT_IN: { id: PickCategory; label: string }[] = [
   { id: 'food', label: 'Food' },
   { id: 'dessert', label: 'Dessert' },
-  { id: 'drinks', label: 'Coffee & tea' },
+  { id: 'drinks', label: 'Drinks' },
   { id: 'bars', label: 'Bars' },
 ];
 
@@ -47,7 +47,7 @@ const PHONE_FIRST = 5;
 const EMPTY: Record<PickCategory, string> = {
   food: 'No places to eat found nearby.',
   dessert: 'No dessert picks near this station yet.',
-  drinks: 'No coffee or tea picks near this station yet.',
+  drinks: 'No bubble tea or coffee picks near this station yet.',
   bars: 'No bar picks near this station yet.',
 };
 
@@ -151,7 +151,8 @@ export function createFoodList(): FoodList {
     const cost = document.createElement('span');
     cost.className = 'pick-cost';
     cost.dataset.testid = 'food-cost';
-    cost.textContent = `${p.place.price} · ${p.place.cost} pp`;
+    cost.textContent = [p.place.price, p.place.cost && `${p.place.cost} pp`].filter(Boolean).join(' · ');
+    cost.hidden = cost.textContent === '';
     cost.title = 'Estimated spend per person';
     const walk = document.createElement('span');
     walk.dataset.testid = 'food-walk';
@@ -173,8 +174,18 @@ export function createFoodList(): FoodList {
     const maps = link(p.place.maps, rating || 'Google Maps', 'food-maps');
     if (rating) maps.classList.add('pick-rating');
     links.append(maps);
-    if (p.source) links.append(dot(), link(p.source.url, p.source.name, 'food-source'));
-    li.append(name, meta, cost, tryEl, why, links);
+    // A Google find needs no second link to Google.
+    if (p.source && p.place.src !== 'google') links.append(dot(), link(p.source.url, p.source.name, 'food-source'));
+    const today = todayText(p.place);
+    const hoursEl = document.createElement('span');
+    hoursEl.className = 'pick-hours';
+    hoursEl.dataset.testid = 'food-hours';
+    hoursEl.textContent = today || 'Hours: check Google Maps';
+    if (today === 'Closed today') hoursEl.classList.add('pick-closed');
+    if (p.place.hours?.length) hoursEl.title = weekText(p.place);
+    if (!p.place.try) tryEl.hidden = true;
+    if (!p.place.why) why.hidden = true;
+    li.append(name, meta, cost, hoursEl, tryEl, why, links);
     return li;
   }
 

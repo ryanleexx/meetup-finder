@@ -133,6 +133,8 @@ export interface Pick {
   reviews?: number;
   /** Link to the place on Google Maps. */
   maps: string;
+  /** Opening hours from Google, Monday first, e.g. "11:30 am to 10 pm" or "Closed". */
+  hours?: string[];
 }
 
 /** public/data/picks.json */

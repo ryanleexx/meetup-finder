@@ -7,9 +7,10 @@ const FILE = JSON.parse(readFileSync(new URL('../../public/data/picks.json', imp
 const fakeFetch = (ok = true) => vi.fn(async (_url: string) => ({ ok, status: ok ? 200 : 404, json: async () => FILE }));
 
 describe('picks.json', () => {
-  it('every place has the dish to try, a source and a Google Maps link', () => {
+  it('every place has something to go on, a source and a Google Maps link', () => {
     for (const p of FILE.places) {
-      expect(p.try, p.name).not.toBe('');
+      // Places found on Google may have no clear dish yet, but then have a review quote.
+      expect(p.try || p.why, p.name).not.toBe('');
       expect(FILE.sources[p.src], `${p.name} source`).toBeDefined();
       expect(p.maps).toMatch(/^https:\/\/(www\.google\.com\/maps|maps\.google\.com)/);
     }

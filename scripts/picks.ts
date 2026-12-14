@@ -31,7 +31,9 @@ export const MIN_REVIEWS = 150;
 /** Sources that take no payment for a listing. */
 export const UNPAID_SOURCES = new Set(['bib', 'bib26', 'a50']);
 
-export interface SourcePlace extends Omit<Pick, 'maps' | 'rating' | 'reviews'> {
+export interface SourcePlace extends Omit<Pick, 'maps'> {
+  /** Google Maps link, when known. */
+  maps?: string;
   lat: number;
   lng: number;
 }
@@ -168,7 +170,7 @@ export function buildPicks(
       }
     }
     const { lat, lng, ...rest } = p;
-    const pick: Pick = { ...rest, maps: g?.maps ?? mapsSearchUrl(p) };
+    const pick: Pick = { ...rest, maps: g?.maps ?? p.maps ?? mapsSearchUrl(p) };
     if (g?.rating !== undefined && (g.reviews ?? 0) > 0) {
       pick.rating = g.rating;
       pick.reviews = g.reviews;
