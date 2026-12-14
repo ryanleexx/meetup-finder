@@ -186,11 +186,12 @@ export function buildPicks(
       if (w <= MAX_WALK) near.push([i, w]);
     });
     if (near.length === 0) continue;
-    // Better-rated first within a category, then nearer.
+    // Nearest first within a category; the better rating breaks a tie.
     near.sort(
       (a, b) =>
         CAT_ORDER.indexOf(places[a[0]].cat) - CAT_ORDER.indexOf(places[b[0]].cat) ||
-        score(places[b[0]], b[1]) - score(places[a[0]], a[1]),
+        a[1] - b[1] ||
+        (places[b[0]].rating ?? 4.3) - (places[a[0]].rating ?? 4.3),
     );
     byStation[s.id] = near;
   }
@@ -198,11 +199,6 @@ export function buildPicks(
     file: { generated: today, googleChecked: google ? today : '', sources: source.sources, places, stations: byStation },
     dropped,
   };
-}
-
-/** Rank: highest Google rating first; the shorter walk breaks a tie. */
-function score(p: Pick, walk: number): number {
-  return (p.rating ?? 4.3) * 100 - walk;
 }
 
 async function main(): Promise<void> {

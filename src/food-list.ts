@@ -41,6 +41,10 @@ const BUILT_IN: { id: PickCategory; label: string }[] = [
   { id: 'bars', label: 'Bars' },
 ];
 
+/** Shown above the picks: how the list is ordered and what the prices mean. */
+const PRICE_NOTE =
+  'Nearest first. Prices are what Google reviewers say they spent per person. Sit-down restaurants may add 10% service charge and 9% GST; hawker stalls do not.';
+
 /** Cards a phone shows before "Show more". */
 const PHONE_FIRST = 5;
 
@@ -153,7 +157,7 @@ export function createFoodList(): FoodList {
     cost.dataset.testid = 'food-cost';
     cost.textContent = [p.place.price, p.place.cost && `${p.place.cost} pp`].filter(Boolean).join(' · ');
     cost.hidden = cost.textContent === '';
-    cost.title = 'Estimated spend per person';
+    cost.title = 'Spend per person, as Google reviewers report it';
     const walk = document.createElement('span');
     walk.dataset.testid = 'food-walk';
     walk.textContent = `${p.walkMinutes} min walk`;
@@ -248,7 +252,8 @@ export function createFoodList(): FoodList {
       list!.classList.remove('food-all');
       list!.replaceChildren(...items);
       list!.hidden = shown.length === 0;
-      setMessage(shown.length === 0 ? EMPTY[tab as PickCategory] : '', shown.length === 0 ? 'food-empty' : null);
+      if (shown.length === 0) setMessage(EMPTY[tab as PickCategory], 'food-empty');
+      else setMessage(PRICE_NOTE, 'food-note');
       list!.scrollLeft = 0;
       markOverflow();
       return;
