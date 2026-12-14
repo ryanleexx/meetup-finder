@@ -53,6 +53,7 @@
 }
 .food-meta { display: block; font-variant-numeric: tabular-nums; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .food-more { display: none; }
+.pick-cost { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
 .pick-try { color: var(--ink); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .pick-try em { font-style: normal; font-weight: 600; color: var(--amber); }
 .pick-why { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
