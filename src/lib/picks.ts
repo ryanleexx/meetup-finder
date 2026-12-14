@@ -55,7 +55,7 @@ export function picksFor(stationId: string): Promise<NearPick[]> {
 }
 
 /** Cuisines that come first in the filter, in this order. */
-export const CUISINE_ORDER = ['Japanese', 'Italian', 'Local', 'Malay', 'Korean'];
+export const CUISINE_ORDER = ['Japanese', 'Italian', 'Local', 'Malay', 'Korean', 'Chinese'];
 
 /** The cuisines among `picks`, the main ones first, then the rest A to Z. */
 export function cuisinesOf(picks: NearPick[]): string[] {

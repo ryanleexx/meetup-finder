@@ -67,7 +67,9 @@ function boxes(page: Page) {
       const r = document.querySelector(sel)!.getBoundingClientRect();
       return { top: r.top, bottom: r.bottom, left: r.left, right: r.right };
     };
-    const items = [...document.querySelectorAll('[data-testid="food-item"]')].map((e) => e.getBoundingClientRect());
+    const items = [...document.querySelectorAll('[data-testid="food-item"]')]
+      .map((e) => e.getBoundingClientRect())
+      .filter((r) => r.width > 0); // places behind "Show more" are hidden
     return {
       food: box('[data-testid="food"]'),
       result: box('[data-testid="result"]'),

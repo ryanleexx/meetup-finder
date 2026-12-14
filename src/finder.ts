@@ -28,8 +28,10 @@ interface Shown {
   going: { slot: number; stationId: string; travel: Travel }[];
   /** Top 3 stations for the current rule. */
   top: Meeting[];
-  /** Index into top of the station on show. */
+  /** Index into top of the station on show, or -1 for a station picked by hand. */
   chosen: number;
+  /** The station picked by hand from the full list, if any. */
+  own: Meeting | null;
   /** Slots and stations at that time, to tell when the result is out of date. */
   key: string;
   shapes: ShapeIndex;
@@ -44,7 +46,7 @@ export interface Finder {
   setRule(rule: Rule): void;
   /** Id of the station on show, or null when there is no result. */
   chosen(): string | null;
-  /** Show this station if it is in the top 3. */
+  /** Show this station: one of the top 3, or any other station anyone can reach. */
   chooseStation(id: string): void;
   /** Run Find. Resolves once the result is on show, or once Find gave up. */
   find(): Promise<void>;
@@ -70,6 +72,7 @@ export function setUpFinder(map: L.Map): Finder {
     gap: result.querySelector('[data-testid="arrival-gap"]')!,
     trips: result.querySelector('[data-testid="trips"]')!,
   };
+  const otherSel = result.querySelector<HTMLSelectElement>('[data-testid="other-station"]')!;
   const layer = createRoutesLayer(map);
   const food = createFoodList();
 
@@ -84,6 +87,12 @@ export function setUpFinder(map: L.Map): Finder {
   const stationsReady = loadStations().then((list) => {
     byId = new Map(list.map((s) => [s.id, s]));
     picker.setStations(list);
+    const seen = new Set<string>();
+    const opts = [...list]
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .filter((s) => !seen.has(s.name) && seen.add(s.name))
+      .map((s) => new Option(s.name, s.id));
+    otherSel.replaceChildren(...opts);
   });
   stationsReady.catch(() => showError('Could not load the station list. Reload the page to try again.'));
   // Load the network once and build its graph once.
@@ -125,7 +134,7 @@ export function setUpFinder(map: L.Map): Finder {
           .map((f) => ({ slot: f.slot, stationId: f.stationId, travel: travelFrom(net.graph, f.stationId) }));
         const top = rank(going.map((g) => g.travel));
         if (top.length === 0) return showError('No station can be reached from every start.');
-        shown = { going, top, chosen: 0, key, shapes: net.shapes };
+        shown = { going, top, chosen: 0, own: null, key, shapes: net.shapes };
         show(true);
         // On phones the map sits above the panel: bring the switcher and map into view.
         if (getComputedStyle(choicesEl!).position !== 'fixed') choicesEl!.scrollIntoView({ block: 'start' });
@@ -144,6 +153,7 @@ export function setUpFinder(map: L.Map): Finder {
     if (shown) {
       shown.top = rank(shown.going.map((g) => g.travel));
       shown.chosen = 0;
+      shown.own = null;
       show(true);
     }
     changed();
@@ -153,21 +163,38 @@ export function setUpFinder(map: L.Map): Finder {
     const chip = (e.target as Element).closest<HTMLButtonElement>('[role="tab"]');
     if (chip && shown) choose(Number(chip.dataset.index), false);
   });
+  otherSel.addEventListener('change', () => pickStation(otherSel.value));
   choicesEl.addEventListener('keydown', (e) => {
     if (!shown) return;
     const n = shown.top.length;
     const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
     if (e.key === 'Home' || e.key === 'End' || step) {
       e.preventDefault();
-      choose(e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : (shown.chosen + step + n) % n, true);
+      choose(e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : (Math.max(shown.chosen, 0) + step + n) % n, true);
     }
   });
 
   function choose(k: number, focus: boolean): void {
     if (!shown || k === shown.chosen) return;
     shown.chosen = k;
+    shown.own = null;
     show(true);
     if (focus) choicesEl!.querySelector<HTMLElement>(`#choice-${k}`)?.focus();
+  }
+
+  /** Show any station: a top 3 chip if it is one, otherwise the hand-picked one. */
+  function pickStation(id: string): void {
+    if (!shown || !byId.has(id)) return;
+    const k = shown.top.findIndex((m) => m.station === id);
+    if (k >= 0) return choose(k, false);
+    const [own] = rankMeetings(
+      shown.going.map((g) => g.travel.minutes),
+      { rule, limit: 1, candidates: [id] },
+    );
+    if (!own) return; // someone can't reach it
+    shown.own = own;
+    shown.chosen = -1;
+    show(true);
   }
 
   function rank(travels: readonly Travel[]): Meeting[] {
@@ -183,7 +210,7 @@ export function setUpFinder(map: L.Map): Finder {
     const s = shown;
     const friends = picker.friends();
     const bySlot = new Map(friends.map((f, i) => [f.slot, { f, i }]));
-    const meeting = s.top[s.chosen];
+    const meeting = s.chosen >= 0 ? s.top[s.chosen] : s.own!;
     const meet = byId.get(meeting.station)!;
     const rows: (TripRow & DrawnFriend)[] = s.going.map((g) => {
       const { f, i } = bySlot.get(g.slot)!;
@@ -199,6 +226,7 @@ export function setUpFinder(map: L.Map): Finder {
 
     renderChoices(choicesEl!, s.top, s.chosen, rule, nameOf);
     renderPanel(parts, meet, rows, nameOf);
+    otherSel.value = meet.id;
     choicesEl!.hidden = false;
     result!.hidden = false;
     food.show(meet); // before the fit below, which keeps the routes clear of it
@@ -247,11 +275,8 @@ export function setUpFinder(map: L.Map): Finder {
     stationsReady: stationsReady.then(() => [...byId.values()]),
     rule: () => rule,
     setRule,
-    chosen: () => (shown ? shown.top[shown.chosen].station : null),
-    chooseStation(id) {
-      const k = shown ? shown.top.findIndex((m) => m.station === id) : -1;
-      if (k >= 0) choose(k, false);
-    },
+    chosen: () => (shown ? (shown.chosen >= 0 ? shown.top[shown.chosen].station : shown.own!.station) : null),
+    chooseStation: pickStation,
     find,
     onChange: (listener) => void listeners.push(listener),
   };
