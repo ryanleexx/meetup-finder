@@ -25,7 +25,7 @@ export const SOURCE_PATH = 'scripts/picks/places.json';
 export const STATIONS_PATH = 'public/data/stations.json';
 export const CACHE_DIR = 'data/raw/picks';
 export const OUT_PATH = 'public/data/picks.json';
-export const MAX_WALK = 12;
+export const MAX_WALK = 10;
 export const MIN_RATING = 4.2;
 export const MIN_REVIEWS = 150;
 /** Sources that take no payment for a listing. */
@@ -200,9 +200,9 @@ export function buildPicks(
   };
 }
 
-/** Rank: a good rating counts for more than a few minutes' walk. */
+/** Rank: highest Google rating first; the shorter walk breaks a tie. */
 function score(p: Pick, walk: number): number {
-  return (p.rating ?? 4.3) * 10 - walk * 0.5;
+  return (p.rating ?? 4.3) * 100 - walk;
 }
 
 async function main(): Promise<void> {

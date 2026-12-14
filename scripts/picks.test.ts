@@ -20,7 +20,7 @@ describe('picks build', () => {
     expect(judge(place(), null)).toBe('not on Google');
     expect(judge(place({ src: 'bib' }), null)).toBe('kept');
   });
-  it('lists a place for each station within 12 minutes walk', () => {
+  it('lists a place for each station within 10 minutes walk', () => {
     const stations = [
       { id: 'near', name: 'Near', codes: [], lines: [], lat: 1.2806, lng: 103.8439, kind: 'MRT' as const },
       { id: 'far', name: 'Far', codes: [], lines: [], lat: 1.35, lng: 103.94, kind: 'MRT' as const },

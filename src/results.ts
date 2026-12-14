@@ -45,7 +45,7 @@ export function renderChoices(
     b.setAttribute('role', 'tab');
     b.setAttribute('aria-controls', 'results');
     b.setAttribute('aria-selected', String(k === chosen));
-    b.tabIndex = k === chosen ? 0 : -1;
+    b.tabIndex = k === Math.max(chosen, 0) ? 0 : -1;
     const rk = document.createElement('span');
     rk.className = 'rk';
     rk.textContent = String(k + 1);

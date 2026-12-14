@@ -155,6 +155,12 @@ body {
 .res-kicker { font-size: 13px; color: var(--ink-2); margin-bottom: 2px; }
 .res-h { font-size: 44px; font-weight: 800; letter-spacing: -.04em; line-height: 1.05; margin-bottom: 10px; overflow-wrap: anywhere; }
 .res-pills .codes { gap: 4px; }
+.res-other { display: flex; align-items: center; gap: 8px; margin: 10px 0 4px; font-size: 13px; color: var(--ink-3); }
+.res-other select {
+  flex: 1; min-width: 0; font: inherit; font-size: 13px; color: var(--ink); background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .16); border-radius: 10px; padding: 6px 8px;
+}
+.res-other select option { color: #111; }
 .res-pills .pill { font-size: 12px; padding: 4px 7px; }
 .sum { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 16px 0 6px; font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .sum b { color: var(--ink); font-weight: 700; }

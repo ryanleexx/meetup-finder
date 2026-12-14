@@ -15,8 +15,8 @@ describe('picks.json', () => {
       expect(p.maps).toMatch(/^https:\/\/(www\.google\.com\/maps|maps\.google\.com)/);
     }
   });
-  it('walks are 1 to 12 minutes', () => {
-    for (const near of Object.values(FILE.stations)) for (const [, w] of near) expect(w).toBeGreaterThanOrEqual(1), expect(w).toBeLessThanOrEqual(12);
+  it('walks are 1 to 10 minutes', () => {
+    for (const near of Object.values(FILE.stations)) for (const [, w] of near) expect(w).toBeGreaterThanOrEqual(1), expect(w).toBeLessThanOrEqual(10);
   });
 });
 
