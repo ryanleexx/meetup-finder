@@ -1,0 +1,18 @@
+/* Parking tab. The cards reuse .food-list and .food-item from food.css. */
+.food-extra:has(.parking-list) { display: flex; flex-direction: column; overflow: hidden; }
+.parking-list { grid-auto-columns: 230px; }
+.parking-price { color: var(--amber); font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.parking-more { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; color: var(--ink-3); }
+.parking-go {
+  margin-top: auto; color: var(--ink-2); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .25);
+  text-underline-offset: 2px;
+}
+.parking-go:hover { color: var(--ink); }
+.parking-note { font-size: 11px; color: var(--ink-3); margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+@media (max-width: 860px) {
+  .food-extra:has(.parking-list) { display: block; overflow: visible; }
+  .parking-list { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); overflow: visible; }
+  .parking-more { -webkit-line-clamp: unset; display: block; }
+  .parking-note { white-space: normal; }
+}

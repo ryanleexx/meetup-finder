@@ -1,0 +1,1267 @@
+{
+ "10 Raeburn Park": null,
+ "112 Katong": {
+  "lat": 1.305291,
+  "lng": 103.905348,
+  "label": "112 Katong, Joo Chiat Road, Katong, Marine Parade, Central Region, Singapore, 428802, Singapore"
+ },
+ "1557 Keppel Road": {
+  "lat": 1.273149,
+  "lng": 103.840623,
+  "label": "1557 Keppel Road, 1557, Keppel Road, Everton Park, HarbourFront, Bukit Merah, Central Region, Singapore, 089066, Singapore"
+ },
+ "25 Toa Payoh Lorong 8": {
+  "lat": 1.339785,
+  "lng": 103.855716,
+  "label": "Lorong 8 Toa Payoh, Braddell, Toa Payoh, Central Region, Singapore, 310225, Singapore"
+ },
+ "27 West Coast Highway": {
+  "lat": 1.274141,
+  "lng": 103.797998,
+  "label": "West Coast Highway, Port, Queenstown, Central Region, Singapore, 117440, Singapore"
+ },
+ "313@Somerset": {
+  "lat": 1.301019,
+  "lng": 103.838506,
+  "label": "313@Somerset, 313, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238895, Singapore"
+ },
+ "34 Boon Leat Terrace": null,
+ "45 Burghley Drive": {
+  "lat": 1.359085,
+  "lng": 103.86155,
+  "label": "Burghley Drive, Serangoon Garden, Serangoon, North-east Region, Singapore, 558778, Singapore"
+ },
+ "798 Upper Bukit Timah Road": {
+  "lat": 1.347651,
+  "lng": 103.771326,
+  "label": "Upper Bukit Timah Road, Nature Reserve, Bukit Panjang, West Region, Singapore, 587976, Singapore"
+ },
+ "8 Shenton Way": {
+  "lat": 1.275859,
+  "lng": 103.847271,
+  "label": "8 Shenton Way, Downtown Core, Central Region, Singapore"
+ },
+ "Alexandra Retail Centre": {
+  "lat": 1.273893,
+  "lng": 103.801456,
+  "label": "Alexandra Retail Centre, 460, Alexandra Road, Pasir Panjang 2, Queenstown, Central Region, Singapore, 119963, Singapore"
+ },
+ "Amara Hotel": {
+  "lat": 1.275018,
+  "lng": 103.843371,
+  "label": "Amara Hotel, Tanjong Pagar Road, Anson, Civic District, Downtown Core, Central Region, Singapore, 088539, Singapore"
+ },
+ "Anchorpoint Shopping Centre": {
+  "lat": 1.288675,
+  "lng": 103.805095,
+  "label": "Anchorpoint, 370, Alexandra Road, Mei Chin, Queenstown, Central Region, Singapore, 159953, Singapore"
+ },
+ "Ang Mo Kio Hub": {
+  "lat": 1.369435,
+  "lng": 103.848334,
+  "label": "Ang Mo Kio Hub, 53, Ang Mo Kio Avenue 3, Ang Mo Kio Town Centre, Ang Mo Kio, North-east Region, Singapore, 569933, Singapore"
+ },
+ "Angullia Park Off-Street": null,
+ "Asia Square": {
+  "lat": 1.278564,
+  "lng": 103.851019,
+  "label": "Asia Square, Marina View, Downtown Central, Civic District, Downtown Core, Central Region, Singapore, 018961, Singapore"
+ },
+ "Atrium @ Orchard": {
+  "lat": 1.299978,
+  "lng": 103.845591,
+  "label": "The Atrium @ Orchard, 60B, Orchard Road, Dhoby Ghaut, Museum, Central Region, Singapore, 238889, Singapore"
+ },
+ "Balestier Plaza": {
+  "lat": 1.325737,
+  "lng": 103.850382,
+  "label": "Balestier Plaza, 400, Balestier Road, Balestier, Whampoa, Novena, Central Region, Singapore, 329802, Singapore"
+ },
+ "Balestier Point": {
+  "lat": 1.322747,
+  "lng": 103.852026,
+  "label": "Balestier Point, 279, Balestier Road, Balestier, Whampoa, Novena, Central Region, Singapore, 329727, Singapore"
+ },
+ "Bangkok Bank Building": {
+  "lat": 1.279231,
+  "lng": 103.847712,
+  "label": "Bangkok Bank, 180, Cecil Street, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 069546, Singapore"
+ },
+ "Bayfront Avenue": {
+  "lat": 1.287111,
+  "lng": 103.860813,
+  "label": "Bayfront Avenue, Bayfront Subzone, Civic District, Downtown Core, Central Region, Singapore, 018974, Singapore"
+ },
+ "Bedok Mall": {
+  "lat": 1.324863,
+  "lng": 103.929228,
+  "label": "Bedok Mall, 311, New Upper Changi Road, Bedok North, Chai Chee, Bedok, East Region, Singapore, 467360, Singapore"
+ },
+ "Bedok Point": null,
+ "Berjaya Hotel": null,
+ "Bras Basah Complex": {
+  "lat": 1.296557,
+  "lng": 103.853649,
+  "label": "Bras Basah Complex, Civic District, Downtown Core, Central Region, Singapore"
+ },
+ "Bugis Junction": {
+  "lat": 1.298899,
+  "lng": 103.855183,
+  "label": "Bugis Junction, 200, Victoria Street, Bugis, Civic District, Downtown Core, Central Region, Singapore, 188021, Singapore"
+ },
+ "Bukit Panjang Plaza": {
+  "lat": 1.380008,
+  "lng": 103.764312,
+  "label": "Bukit Panjang Plaza, 1, Jelebu Road, Jelebu, Bukit Panjang, West Region, Singapore, 677743, Singapore"
+ },
+ "Bukit Timah Plaza (Multi-Storey Car Park)": {
+  "lat": 1.338496,
+  "lng": 103.778511,
+  "label": "Bukit Timah Plaza, 1, Jalan Anak Bukit, Anak Bukit, Bukit Timah, Central Region, Singapore, 588996, Singapore"
+ },
+ "Bukit Timah Shopping Centre": {
+  "lat": 1.343227,
+  "lng": 103.775786,
+  "label": "Bukit Timah Shopping Centre, 170, Upper Bukit Timah Road, Anak Bukit, Bukit Timah, Central Region, Singapore, 588179, Singapore"
+ },
+ "Burlington Square": {
+  "lat": 1.302263,
+  "lng": 103.852653,
+  "label": "Burlington Square, Bencoolen Street, Bencoolen, Little India, Rochor, Central Region, Singapore, 189646, Singapore"
+ },
+ "CapitaCommercial Trust (CCT)": null,
+ "Capital Square": null,
+ "Capital Tower": {
+  "lat": 1.277681,
+  "lng": 103.847654,
+  "label": "Capital Tower, 168, Robinson Road, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068912, Singapore"
+ },
+ "Carlton Hotel": {
+  "lat": 1.296106,
+  "lng": 103.852572,
+  "label": "Carlton Hotel Singapore, 76, Bras Basah Road, City Hall, Civic District, Downtown Core, Central Region, Singapore, 189558, Singapore"
+ },
+ "Cathay Cineleisure Orchard": {
+  "lat": 1.301504,
+  "lng": 103.83648,
+  "label": "Cathay Cineleisure Orchard, 8, Grange Road, Somerset, Orchard, Central Region, Singapore, 239695, Singapore"
+ },
+ "Causeway Point": {
+  "lat": 1.43604,
+  "lng": 103.786023,
+  "label": "Causeway Point, 1, Woodlands Square, Woodlands Regional Centre, Woodlands, North Region, Singapore, 738099, Singapore"
+ },
+ "Central ©": null,
+ "Central Mall": {
+  "lat": 1.289071,
+  "lng": 103.842873,
+  "label": "Central Mall, 5, Magazine Road, Clarke Quay, Singapore River, Central Region, Singapore, 059573, Singapore"
+ },
+ "Central Place": null,
+ "Century Square": {
+  "lat": 1.352538,
+  "lng": 103.943813,
+  "label": "Century Square, 2, Tampines Central 5, Tampines East, Tampines, East Region, Singapore, 529509, Singapore"
+ },
+ "Changi Airport - South Car Park (between T2 and JetQuay)": null,
+ "Changi Airport - T1, T2, T3": {
+  "lat": 1.354575,
+  "lng": 103.985405,
+  "label": "Changi Airport Terminal 3, 65, Airport Boulevard, Changi, East Region, Singapore, 819663, Singapore"
+ },
+ "Changi Chapel and Museum (The Changi Museum)": null,
+ "Changi City Point": {
+  "lat": 1.33431,
+  "lng": 103.962862,
+  "label": "Changi City Point, 5, Changi Business Park Central 1, Changi Business Park, Tampines, East Region, Singapore, 486038, Singapore"
+ },
+ "Changi Village Hotel": {
+  "lat": 1.390038,
+  "lng": 103.986785,
+  "label": "Changi Village Hotel, Changi Village Road, Changi, Changi Village, East Region, Singapore, 500005, Singapore"
+ },
+ "Chijmes": {
+  "lat": 1.295207,
+  "lng": 103.852113,
+  "label": "CHIJMES, Civic District, Downtown Core, Central Region, Singapore, 187996, Singapore"
+ },
+ "China Square Central": {
+  "lat": 1.284387,
+  "lng": 103.846883,
+  "label": "China Square, Tanjong Pagar, Outram, Central Region, Singapore"
+ },
+ "Chinatown Heritage Centre": {
+  "lat": 1.283496,
+  "lng": 103.84433,
+  "label": "Chinatown Heritage Centre, 48, Pagoda Street, Chinatown, Tanjong Pagar, Outram, Central Region, Singapore, 059207, Singapore"
+ },
+ "Chinatown Point": {
+  "lat": 1.285198,
+  "lng": 103.844905,
+  "label": "Chinatown Point, 133, New Bridge Road, China Square, Tanjong Pagar, Outram, Central Region, Singapore, 059413, Singapore"
+ },
+ "Chinese Garden": {
+  "lat": 1.342414,
+  "lng": 103.732547,
+  "label": "Chinese Garden, Boon Lay Way, Lakeside (leisure), Jurong East, West Region, Singapore, 609959, Singapore"
+ },
+ "City Plaza": {
+  "lat": 1.314718,
+  "lng": 103.893414,
+  "label": "City Plaza, 810, Geylang Road, Geylang East, Joo Chiat, Geylang, Central Region, Singapore, 409286, Singapore"
+ },
+ "City Square Mall": {
+  "lat": 1.311354,
+  "lng": 103.856571,
+  "label": "City Square Mall, 180, Kitchener Road, Lavender, Little India, Kallang, Central Region, Singapore, 208539, Singapore"
+ },
+ "Clarke Quay": {
+  "lat": 1.288241,
+  "lng": 103.846428,
+  "label": "Clarke Quay, 10, Eu Tong Sen Street, Clarke Quay, Singapore River, Central Region, Singapore, 059815, Singapore"
+ },
+ "Clifford Centre": null,
+ "ComCentre (Exeter Rd)": {
+  "lat": 1.298818,
+  "lng": 103.838442,
+  "label": "Comcentre Redevelopment, Orchard, Central Region, Singapore"
+ },
+ "Compass Point": {
+  "lat": 1.391892,
+  "lng": 103.895012,
+  "label": "Compass One, 1, Sengkang Square, Sengkang Town Centre, Compassvale, Sengkang, North-east Region, Singapore, 545078, Singapore"
+ },
+ "Concorde Hotel": {
+  "lat": 1.300808,
+  "lng": 103.841874,
+  "label": "Concorde Hotel, 100, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238840, Singapore"
+ },
+ "Conrad Centennial Hotel": null,
+ "Conrad Centennial Singapore": {
+  "lat": 1.293437,
+  "lng": 103.858773,
+  "label": "Conrad Centennial, Millenia Walk - Park & Dine, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 038982, Singapore"
+ },
+ "Copthorne King's Hotel": {
+  "lat": 1.288189,
+  "lng": 103.836622,
+  "label": "Copthorne King's Hotel Singapore, 403, Havelock Road, Robertson Quay, Singapore River, Central Region, Singapore, 169632, Singapore"
+ },
+ "Copthorne Orchid Hotel": null,
+ "Coronation Shopping Plaza": {
+  "lat": 1.323829,
+  "lng": 103.810006,
+  "label": "Coronation Shopping Plaza, 587, Bukit Timah Road, Coronation Road, Holland Village, Bukit Timah, Central Region, Singapore, 269707, Singapore"
+ },
+ "CPF Building Robinson Road": null,
+ "D'Resort": {
+  "lat": 1.379676,
+  "lng": 103.955264,
+  "label": "D’Resort @ Downtown East, Pasir Ris Close, Pasir Ris Park, Pasir Ris, East Region, Singapore, 508855, Singapore"
+ },
+ "DBS Building": null,
+ "Delfi Orchard": {
+  "lat": 1.307167,
+  "lng": 103.828473,
+  "label": "Delfi Orchard, 402, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238876, Singapore"
+ },
+ "Downtown East": {
+  "lat": 1.37733,
+  "lng": 103.954665,
+  "label": "Downtown East, 1, Pasir Ris Close, Pasir Ris Park, Pasir Ris, East Region, Singapore, 519599, Singapore"
+ },
+ "East Coast Park E1/E2/E3 Off-Street": null,
+ "Eastpoint Mall": {
+  "lat": 1.342425,
+  "lng": 103.952834,
+  "label": "Eastpoint Shopping Mall, Simei Street 6, Simei, Changi Business Park, Tampines, East Region, Singapore, 520253, Singapore"
+ },
+ "Elizabeth Hotel": null,
+ "Far East Plaza": {
+  "lat": 1.307143,
+  "lng": 103.833641,
+  "label": "Far East Plaza, Orchard Promenade, Boulevard, Orchard, Central Region, Singapore, 228213, Singapore"
+ },
+ "Far East Shopping Centre": {
+  "lat": 1.305583,
+  "lng": 103.830041,
+  "label": "Far East Shopping Centre, 545, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238882, Singapore"
+ },
+ "Far East Square": {
+  "lat": 1.283397,
+  "lng": 103.848205,
+  "label": "Far East Square, Tanjong Pagar, Outram, Central Region, Singapore"
+ },
+ "Far Eastern Bank Building": {
+  "lat": 1.27998,
+  "lng": 103.848142,
+  "label": "Far Eastern Bank Building, 156, Cecil Street, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 069544, Singapore"
+ },
+ "Fortune Centre": {
+  "lat": 1.300348,
+  "lng": 103.852292,
+  "label": "Fortune Centre, 190, Middle Road, Victoria, Little India, Rochor, Central Region, Singapore, 188979, Singapore"
+ },
+ "Forum The Shopping Mall": {
+  "lat": 1.306111,
+  "lng": 103.828699,
+  "label": "Forum The Shopping Mall, 583, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238875, Singapore"
+ },
+ "Four Seasons Hotel": {
+  "lat": 1.305216,
+  "lng": 103.828685,
+  "label": "Four Seasons Hotel, 190, Orchard Boulevard, Boulevard, Orchard, Central Region, Singapore, 248646, Singapore"
+ },
+ "Fu Lu Shou Complex": {
+  "lat": 1.30159,
+  "lng": 103.854464,
+  "label": "Fu Lu Shou Complex, 149, Rochor Road, Bugis, Civic District, Downtown Core, Central Region, Singapore, 188425, Singapore"
+ },
+ "Fullerton Hotel": {
+  "lat": 1.286202,
+  "lng": 103.853073,
+  "label": "The Fullerton Hotel, 1, Fullerton Square, Clifford Pier, Civic District, Downtown Core, Central Region, Singapore, 049178, Singapore"
+ },
+ "Funan DigitaLife Mall": {
+  "lat": 1.291313,
+  "lng": 103.849947,
+  "label": "Funan, 107, North Bridge Road, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179105, Singapore"
+ },
+ "Furama City Centre Singapore": {
+  "lat": 1.286554,
+  "lng": 103.844623,
+  "label": "Furama City Centre Singapore, 60, Eu Tong Sen Street, Pearl's Hill, Tanjong Pagar, Outram, Central Region, Singapore, 059804, Singapore"
+ },
+ "Furama Riverfront Singapore": {
+  "lat": 1.287534,
+  "lng": 103.836019,
+  "label": "Furama Riverfront Singapore, 405, Havelock Road, Robertson Quay, Singapore River, Central Region, Singapore, 169633, Singapore"
+ },
+ "Gallery Hotel": {
+  "lat": 1.315442,
+  "lng": 103.858989,
+  "label": "Moni Gallery Hostel, 263,265, Lavender Street, Lavender, Kallang, Central Region, Singapore, 338795, Singapore"
+ },
+ "Gillman Barracks": {
+  "lat": 1.276846,
+  "lng": 103.804061,
+  "label": "Gillman Barracks, Alexandra, Bukit Merah, Central Region, Singapore"
+ },
+ "Golden Mile Complex": {
+  "lat": 1.302724,
+  "lng": 103.86508,
+  "label": "Golden Mile Complex, 5001, Beach Road, Crawford, Kallang, Central Region, Singapore, 199588, Singapore"
+ },
+ "Golden Shoe Complex": null,
+ "Goldhill Plaza": {
+  "lat": 1.317959,
+  "lng": 103.843943,
+  "label": "Goldhill Plaza, Moulmein, Whampoa, Novena, Central Region, Singapore, 307608, Singapore"
+ },
+ "Goodwood Park Hotel": {
+  "lat": 1.30869,
+  "lng": 103.834994,
+  "label": "Goodwood Park Hotel, 22, Scotts Road, Boulevard, Orchard, Central Region, Singapore, 228221, Singapore"
+ },
+ "Grand Copthorne Waterfront Hotel": {
+  "lat": 1.290508,
+  "lng": 103.834998,
+  "label": "Grand Copthorne Waterfront Hotel, 392, Havelock Road, Robertson Quay, Singapore River, Central Region, Singapore, 169663, Singapore"
+ },
+ "Grand Hyatt Hotel": {
+  "lat": 1.306338,
+  "lng": 103.833318,
+  "label": "Grand Hyatt Hotel, Nutmeg Road, Cairnhill, Newton, Central Region, Singapore, 228211, Singapore"
+ },
+ "Grand Hyatt Singapore": {
+  "lat": 1.306345,
+  "lng": 103.833283,
+  "label": "Grand Hyatt Singapore, 10-12, Scotts Road, Boulevard, Orchard, Central Region, Singapore, 228211, Singapore"
+ },
+ "Grand Mecure Roxy Hotel": null,
+ "Grand Mercure Roxy Hotel": {
+  "lat": 1.303117,
+  "lng": 103.9046,
+  "label": "Grand Mercure Roxy Hotel, 50, East Coast Road, Marine Parade, Central Region, Singapore, 428769, Singapore"
+ },
+ "Grand Pacific Hotel (Formerly Allson Hotel)": {
+  "lat": 1.297365,
+  "lng": 103.852596,
+  "label": "Hotel Grand Pacific, 101, Victoria Street, Victoria, Rochor, Central Region, Singapore, 188018, Singapore"
+ },
+ "Grand Park City Hall": {
+  "lat": 1.292695,
+  "lng": 103.850279,
+  "label": "Grand Park City Hall, 10, Coleman Street, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179809, Singapore"
+ },
+ "Grand Park City Hall Hotel": {
+  "lat": 1.292629,
+  "lng": 103.850124,
+  "label": "Grand Park City Hall, 10, Coleman Street, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179809, Singapore"
+ },
+ "Grand Park Orchard": null,
+ "Grange Road Off-Street": null,
+ "Great Eastern Centre": {
+  "lat": 1.284768,
+  "lng": 103.847782,
+  "label": "Great Eastern Centre, 1, Pickering Street, Phillip, Civic District, Downtown Core, Central Region, Singapore, 048659, Singapore"
+ },
+ "Great World City": {
+  "lat": 1.293452,
+  "lng": 103.831993,
+  "label": "Great World City, 1, Kim Seng Promenade, Robertson Quay, Singapore River, Central Region, Singapore, 237994, Singapore"
+ },
+ "Harbourfront Centre": {
+  "lat": 1.264146,
+  "lng": 103.820244,
+  "label": "HarbourFront Centre, 2, Maritime Square, HarbourFront, Bukit Merah, Central Region, Singapore, 099253, Singapore"
+ },
+ "Haw Par Villa": {
+  "lat": 1.282477,
+  "lng": 103.781826,
+  "label": "Haw Par Villa, West Coast Highway, Port, one-north, Queenstown, Central Region, Singapore, 117396, Singapore"
+ },
+ "Hay Dairies Goat Farm": {
+  "lat": 1.432062,
+  "lng": 103.709569,
+  "label": "Hay Dairies Goat Farm, Lim Chu Kang Lane 4, Lim Chu Kang, North Region, Singapore, 718851, Singapore"
+ },
+ "Heartland Mall": {
+  "lat": 1.359469,
+  "lng": 103.885245,
+  "label": "Heartland Mall, 205, Hougang Street 21, Lorong Ah Soo, Hougang, North-east Region, Singapore, 530205, Singapore"
+ },
+ "Hilton Hotel": {
+  "lat": 1.301908,
+  "lng": 103.835916,
+  "label": "Hilton Singapore Orchard, 333, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238867, Singapore"
+ },
+ "Hindoo Road Off-Street": null,
+ "Holiday Inn Atrium": {
+  "lat": 1.288777,
+  "lng": 103.834463,
+  "label": "Holiday Inn (Atrium), 317, Outram Road, Robertson Quay, Singapore River, Central Region, Singapore, 169075, Singapore"
+ },
+ "Holiday Inn Atrium Singapore": {
+  "lat": 1.288777,
+  "lng": 103.834463,
+  "label": "Holiday Inn (Atrium), 317, Outram Road, Robertson Quay, Singapore River, Central Region, Singapore, 169075, Singapore"
+ },
+ "Holiday Inn Express Singapore": {
+  "lat": 1.289073,
+  "lng": 103.841986,
+  "label": "Holiday Inn Express Singapore Clarke Quay, 2, Magazine Road, Clarke Quay, Singapore River, Central Region, Singapore, 059573, Singapore"
+ },
+ "Holiday Inn Singapore Orchard City Centre": {
+  "lat": 1.302295,
+  "lng": 103.841092,
+  "label": "Holiday Inn Singapore Orchard City Centre, 11, Cavenagh Road, Somerset, Orchard, Central Region, Singapore, 229616, Singapore"
+ },
+ "Holland Road Shopping Centre": {
+  "lat": 1.31033,
+  "lng": 103.795411,
+  "label": "Holland Road Shopping Centre, 211, Holland Avenue, Holland Drive, Queenstown, Central Region, Singapore, 278967, Singapore"
+ },
+ "Hong Leong Building": {
+  "lat": 1.281364,
+  "lng": 103.850916,
+  "label": "Hong Leong Building, 16, Raffles Quay, Raffles Place, Civic District, Downtown Core, Central Region, Singapore, 048581, Singapore"
+ },
+ "Hougang Green Shopping Mall": {
+  "lat": 1.379099,
+  "lng": 103.887833,
+  "label": "Hougang Green Shopping Mall, Hougang Street 51, Trafalgar, Buangkok, Hougang, North-east Region, Singapore, 530563, Singapore"
+ },
+ "Hougang Mall": {
+  "lat": 1.372574,
+  "lng": 103.893788,
+  "label": "Hougang Mall, 90, Hougang Avenue 10, Hougang Central, Buangkok, Hougang, North-east Region, Singapore, 538766, Singapore"
+ },
+ "Hougang Plaza": null,
+ "Hub Synergy Point (Formerly Apex tower)": {
+  "lat": 1.274056,
+  "lng": 103.844685,
+  "label": "Hub Synergy Point, 70, Anson Road, Anson, Civic District, Downtown Core, Central Region, Singapore, 079905, Singapore"
+ },
+ "Icon Village": {
+  "lat": 1.27519,
+  "lng": 103.844537,
+  "label": "Icon Village, 10, Gopeng Street, Tanjong Pagar, Civic District, Downtown Core, Central Region, Singapore, 078878, Singapore"
+ },
+ "IKEA (Alexandra)": null,
+ "IKEA (Tampines)": {
+  "lat": 1.374171,
+  "lng": 103.932399,
+  "label": "IKEA, 60, Tampines North Drive 2, Tampines North, Tampines, East Region, Singapore, 528764, Singapore"
+ },
+ "Iluma": null,
+ "IMM Building": {
+  "lat": 1.334653,
+  "lng": 103.747742,
+  "label": "IMM Building, Toh Guan Road, Toh Guan, Jurong East, West Region, Singapore, 609601, Singapore"
+ },
+ "Income At Raffles ( former Hitachi tower)": null,
+ "Inter-continental Hotel": null,
+ "Inter-continental Singapore Hotel": null,
+ "International Building": {
+  "lat": 1.30605,
+  "lng": 103.831008,
+  "label": "International Building, 360, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238869, Singapore"
+ },
+ "International Plaza": {
+  "lat": 1.275755,
+  "lng": 103.8459,
+  "label": "International Plaza, 10, Anson Road, Tanjong Pagar, Civic District, Downtown Core, Central Region, Singapore, 079903, Singapore"
+ },
+ "ION Orchard": {
+  "lat": 1.303948,
+  "lng": 103.831905,
+  "label": "ION Orchard, 2, Orchard Turn, Boulevard, Orchard, Central Region, Singapore, 238801, Singapore"
+ },
+ "JCube": null,
+ "Junction 10": {
+  "lat": 1.38036,
+  "lng": 103.76013,
+  "label": "Junction 10, 1, Woodlands Road, Teck Whye, Choa Chu Kang, West Region, Singapore, 677899, Singapore"
+ },
+ "Junction 8 Shopping Centre": {
+  "lat": 1.350589,
+  "lng": 103.848745,
+  "label": "Junction 8, 9, Bishan Place, Bishan East, Bishan, Central Region, Singapore, 579837, Singapore"
+ },
+ "Jurong Bird Park": {
+  "lat": 1.320771,
+  "lng": 103.707991,
+  "label": "Jurong Bird Park, Bird Park Drive, Liu Fang, Boon Lay, Singapore, 628925, Singapore"
+ },
+ "Jurong Point Shopping Centre": {
+  "lat": 1.339565,
+  "lng": 103.705217,
+  "label": "Jurong Point, 1, Jurong West Central 2, Jurong West Central, Jurong West, West Region, Singapore, 648886, Singapore"
+ },
+ "Jurong Theatre": null,
+ "Kampong Bugis Off-Street": null,
+ "Kampong Kapor Road Off-Street": null,
+ "Katong Shopping Centre": {
+  "lat": 1.303878,
+  "lng": 103.901173,
+  "label": "Katong Shopping Centre, 865, Mountbatten Road, Marine Parade, Central Region, Singapore, 437844, Singapore"
+ },
+ "Katong Village": {
+  "lat": 1.303751,
+  "lng": 103.902938,
+  "label": "Village Hotel (Katong), 25, Marine Parade Road, Marine Parade, Central Region, Singapore, 449536, Singapore"
+ },
+ "Keck Seng Tower": {
+  "lat": 1.280155,
+  "lng": 103.848955,
+  "label": "Keck Seng Tower, 133, Cecil Street, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 069535, Singapore"
+ },
+ "Keppel Bay Tower / Harbourfront Tower One": null,
+ "Keypoint": null,
+ "klapsons, The Boutique Hotel": null,
+ "Labrador Secret Tunnel ( Labrador Park )": null,
+ "Landmark Village Hotel": {
+  "lat": 1.301626,
+  "lng": 103.857494,
+  "label": "Landmark Village Hotel, Ophir Road, Kampong Glam, Little India, Rochor, Central Region, Singapore, 188061, Singapore"
+ },
+ "Landmark Village Hotel (Formally Golden Landmark Hotel)": {
+  "lat": 1.301626,
+  "lng": 103.857494,
+  "label": "Landmark Village Hotel, Ophir Road, Kampong Glam, Little India, Rochor, Central Region, Singapore, 188061, Singapore"
+ },
+ "Liang Court": null,
+ "Liat Towers": {
+  "lat": 1.305078,
+  "lng": 103.830726,
+  "label": "Liat Towers, Orchard Promenade, Boulevard, Orchard, Central Region, Singapore, 238882, Singapore"
+ },
+ "Lifelong Learning Institute": {
+  "lat": 1.319626,
+  "lng": 103.892812,
+  "label": "Lifelong Learning Institute, Eunos Road 8, Geylang East, Eunos, Geylang, Central Region, Singapore, 409051, Singapore"
+ },
+ "Lot 1 Shopping Centre": {
+  "lat": 1.385074,
+  "lng": 103.745017,
+  "label": "Lot One Shoppers' Mall, 21, Choa Chu Kang Avenue 4, Choa Chu Kang Central, Choa Chu Kang, West Region, Singapore, 689812, Singapore"
+ },
+ "Lucky Plaza": {
+  "lat": 1.304603,
+  "lng": 103.833912,
+  "label": "Lucky Plaza, 304, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238863, Singapore"
+ },
+ "M Hotel": {
+  "lat": 1.273692,
+  "lng": 103.844902,
+  "label": "M Hotel, Anson Road, Anson, Civic District, Downtown Core, Central Region, Singapore, 079908, Singapore"
+ },
+ "Mandai Orchid Garden": null,
+ "Mandarin Gallery": {
+  "lat": 1.301952,
+  "lng": 103.836627,
+  "label": "Mandarin Gallery, Orchard Promenade, Boulevard, Orchard, Central Region, Singapore, 348548, Singapore"
+ },
+ "Mandarin Orchard Singapore": {
+  "lat": 1.301908,
+  "lng": 103.835916,
+  "label": "Hilton Singapore Orchard, 333, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238867, Singapore"
+ },
+ "Mandarin Oriental Hotel": {
+  "lat": 1.290713,
+  "lng": 103.858345,
+  "label": "Mandarin Oriental Hotel, 5, Raffles Avenue, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039797, Singapore"
+ },
+ "Marina Bay Financial Centre Tower 1, 2 ,3 & Marina Bay Link Mall": {
+  "lat": 1.280836,
+  "lng": 103.853989,
+  "label": "Marina Bay Link Mall, Marina View, Central Subzone, Civic District, Downtown Core, Central Region, Singapore, 018985, Singapore"
+ },
+ "Marina Bay Sands": {
+  "lat": 1.283697,
+  "lng": 103.860723,
+  "label": "Marina Bay Sands, 10, Bayfront Avenue, Bayfront Subzone, Civic District, Downtown Core, Central Region, Singapore, 018956, Singapore"
+ },
+ "Marina Mandarin Hotel": null,
+ "Marina Square": {
+  "lat": 1.291274,
+  "lng": 103.857184,
+  "label": "Marina Square, 6, Raffles Boulevard, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039594, Singapore"
+ },
+ "Memories at Old Ford Factory": null,
+ "Merchant Square": null,
+ "Meritus Mandarin Singapore": null,
+ "Millenia Singapore": {
+  "lat": 1.290534,
+  "lng": 103.860074,
+  "label": "The Ritz-Carlton, Millenia Singapore, 7, Raffles Avenue, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039799, Singapore"
+ },
+ "Millenia Walk (Basement Car Park)": {
+  "lat": 1.292471,
+  "lng": 103.85964,
+  "label": "Millenia Walk, 9, Raffles Boulevard, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039596, Singapore"
+ },
+ "Millenia Walk (Surface parking @ L1)": {
+  "lat": 1.292471,
+  "lng": 103.85964,
+  "label": "Millenia Walk, 9, Raffles Boulevard, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039596, Singapore"
+ },
+ "Mount Faber (Jewel Box)": {
+  "lat": 1.273567,
+  "lng": 103.817645,
+  "label": "Mount Faber, Singapore, 098801, Singapore"
+ },
+ "Mustafa Centre": {
+  "lat": 1.310117,
+  "lng": 103.855323,
+  "label": "Mustafa Centre, Syed Alwi Road, Lavender, Little India, Kallang, Central Region, Singapore, 207695, Singapore"
+ },
+ "National Museum of Singapore": {
+  "lat": 1.296548,
+  "lng": 103.848317,
+  "label": "National Museum of Singapore, 93, Stamford Road, Bras Basah, Museum, Central Region, Singapore, 178897, Singapore"
+ },
+ "Neil Road Off-Street": null,
+ "Nex Mall": {
+  "lat": 1.350564,
+  "lng": 103.872227,
+  "label": "nex, 23, Serangoon Central, Serangoon, North-east Region, Singapore, 556083, Singapore"
+ },
+ "Ngee Ann City": {
+  "lat": 1.302617,
+  "lng": 103.834528,
+  "label": "Ngee Ann City, 391, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238872, Singapore"
+ },
+ "North Bridge Centre": {
+  "lat": 1.297213,
+  "lng": 103.854941,
+  "label": "North Bridge Centre, 420, North Bridge Road, Bugis, Civic District, Downtown Core, Central Region, Singapore, 188727, Singapore"
+ },
+ "Northpoint Shopping Centre": {
+  "lat": 1.429924,
+  "lng": 103.835991,
+  "label": "Northpoint Shopping Centre, Yishun Central Service Road, Yishun Central, Chong Pang, Yishun, North Region, Singapore, 768794, Singapore"
+ },
+ "NUH": {
+  "lat": 1.292814,
+  "lng": 103.782437,
+  "label": "NUH Utility Block, 5A, Lower Kent Ridge Road, National University of Singapore, one-north, Queenstown, Central Region, Singapore, 117599, Singapore"
+ },
+ "OCBC centre": {
+  "lat": 1.285487,
+  "lng": 103.849266,
+  "label": "OCBC Centre, South Canal Road, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 049406, Singapore"
+ },
+ "OG Orchard Point": null,
+ "One Fullerton": {
+  "lat": 1.285703,
+  "lng": 103.853945,
+  "label": "One Fullerton, 1, Fullerton Road, Clifford Pier, Civic District, Downtown Core, Central Region, Singapore, 049213, Singapore"
+ },
+ "One Raffles Quay": {
+  "lat": 1.281184,
+  "lng": 103.85189,
+  "label": "One Raffles Quay, 1, Raffles Quay, Downtown Central, Civic District, Downtown Core, Central Region, Singapore, 049247, Singapore"
+ },
+ "Orchard Building": {
+  "lat": 1.301383,
+  "lng": 103.837348,
+  "label": "Orchard Building, 1, Grange Road, Somerset, Orchard, Central Region, Singapore, 239693, Singapore"
+ },
+ "Orchard Central": {
+  "lat": 1.300643,
+  "lng": 103.839923,
+  "label": "Orchard Central, 181, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238896, Singapore"
+ },
+ "Orchard Grand Court Hotel": null,
+ "Orchard Hotel Shopping Arcade": null,
+ "Orchard Parade Hotel": null,
+ "Orchard Plaza": {
+  "lat": 1.301149,
+  "lng": 103.841114,
+  "label": "Orchard Plaza, 150, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238841, Singapore"
+ },
+ "Orchard Towers": {
+  "lat": 1.306976,
+  "lng": 103.829209,
+  "label": "Orchard Towers, 400, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238875, Singapore"
+ },
+ "orchardgateway": {
+  "lat": 1.300702,
+  "lng": 103.8389,
+  "label": "Hotel Jen (Orchardgateway), 277, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238858, Singapore"
+ },
+ "OUB Centre": {
+  "lat": 1.284298,
+  "lng": 103.851062,
+  "label": "One Raffles Place, 1, Raffles Place, Civic District, Downtown Core, Central Region, Singapore, 048616, Singapore"
+ },
+ "OUE Bayfront (Formerly Overseas Union House)": {
+  "lat": 1.282968,
+  "lng": 103.852869,
+  "label": "OUE Bayfront, 50, Collyer Quay, Clifford Pier, Civic District, Downtown Core, Central Region, Singapore, 049321, Singapore"
+ },
+ "Pacific Plaza": {
+  "lat": 1.30656,
+  "lng": 103.832124,
+  "label": "Pacific Plaza, 9, Scotts Road, Boulevard, Orchard, Central Region, Singapore, 228210, Singapore"
+ },
+ "Palais Renaissance": {
+  "lat": 1.30672,
+  "lng": 103.829652,
+  "label": "Palais Renaissance, 390, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238875, Singapore"
+ },
+ "Pan Pacific Hotel": {
+  "lat": 1.307345,
+  "lng": 103.829862,
+  "label": "Pan Pacific Orchard, 10, Claymore Road, Orange Grove, Newton, Central Region, Singapore, 229540, Singapore"
+ },
+ "Pan Pacific Orchard": {
+  "lat": 1.307345,
+  "lng": 103.829862,
+  "label": "Pan Pacific Orchard, 10, Claymore Road, Orange Grove, Newton, Central Region, Singapore, 229540, Singapore"
+ },
+ "Paragon Shopping Centre": {
+  "lat": 1.303737,
+  "lng": 103.83552,
+  "label": "Paragon, 290, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238859, Singapore"
+ },
+ "Paramount Hotel": null,
+ "Parklane Shopping Mall": {
+  "lat": 1.300691,
+  "lng": 103.849458,
+  "label": "Parklane Shopping Mall, 35, Selegie Road, Selegie, Little India, Rochor, Central Region, Singapore, 188307, Singapore"
+ },
+ "PARKROYAL on Beach Road": {
+  "lat": 1.300204,
+  "lng": 103.860761,
+  "label": "PARKROYAL on Beach Road, 7500, Beach Road, Kampong Glam, Little India, Rochor, Central Region, Singapore, 199591, Singapore"
+ },
+ "Parkway Parade": {
+  "lat": 1.301373,
+  "lng": 103.905178,
+  "label": "Parkway Parade, 80, Marine Parade Road, Marine Parade, Central Region, Singapore, 449269, Singapore"
+ },
+ "Parliament House": null,
+ "Pearl's Centre": null,
+ "Penang Road Off-Street": null,
+ "Peninsula Excelsior Hotel": {
+  "lat": 1.291946,
+  "lng": 103.84982,
+  "label": "Peninsula Excelsior Hotel, 3 & 5, Coleman Street, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179805, Singapore"
+ },
+ "Peninsular Plaza": {
+  "lat": 1.292325,
+  "lng": 103.85083,
+  "label": "Peninsula Plaza, 111, North Bridge Road, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179098, Singapore"
+ },
+ "People's Park Centre": {
+  "lat": 1.285836,
+  "lng": 103.844034,
+  "label": "People's Park Centre, 101, Upper Cross Street, Pearl's Hill, Tanjong Pagar, Outram, Central Region, Singapore, 058357, Singapore"
+ },
+ "Plaza Singapura": {
+  "lat": 1.300441,
+  "lng": 103.844903,
+  "label": "Plaza Singapura, 68, Orchard Road, Dhoby Ghaut, Museum, Central Region, Singapore, 238839, Singapore"
+ },
+ "PoMo (Fomerly Paradiz Centre)": null,
+ "PWC Building": null,
+ "Queensway Shopping Centre": {
+  "lat": 1.287538,
+  "lng": 103.803506,
+  "label": "Queensway Shopping Centre, Alexandra Road, Queensway, Queenstown, Central Region, Singapore, 149053, Singapore"
+ },
+ "Raffles City": {
+  "lat": 1.293391,
+  "lng": 103.853256,
+  "label": "Raffles City, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179103, Singapore"
+ },
+ "Raffles Hotel": {
+  "lat": 1.294682,
+  "lng": 103.854641,
+  "label": "Raffles Hotel, 1, Beach Road, City Hall, Civic District, Downtown Core, Central Region, Singapore, 189673, Singapore"
+ },
+ "Ramada Hotel": null,
+ "Reflections at Bukit Chandu": {
+  "lat": 1.279472,
+  "lng": 103.794083,
+  "label": "Reflections at Bukit Chandu, 31K, Pepys Road, Kent Ridge, Queenstown, Central Region, Singapore, 118458, Singapore"
+ },
+ "Regent Hotel": null,
+ "Rendezvous Hotel": {
+  "lat": 1.298583,
+  "lng": 103.849316,
+  "label": "Rendezvous Hotel Singapore, 9, Bras Basah Road, Bras Basah, Museum, Central Region, Singapore, 189559, Singapore"
+ },
+ "Republic Plaza": {
+  "lat": 1.283052,
+  "lng": 103.85093,
+  "label": "Republic Plaza, 9, Raffles Place, Civic District, Downtown Core, Central Region, Singapore, 048619, Singapore"
+ },
+ "Resorts World Sentosa": {
+  "lat": 1.255746,
+  "lng": 103.821234,
+  "label": "Resorts World Sentosa, 8, Sentosa Gateway, Southern Islands, Singapore, 098269, Singapore"
+ },
+ "Resorts World Sentosa - Universal Studios Singapore (RWS B1 car park)": null,
+ "Rivervale Mall": {
+  "lat": 1.392235,
+  "lng": 103.904403,
+  "label": "Rivervale Mall, 11, Rivervale Crescent, Rivervale, Sengkang, North-east Region, Singapore, 545082, Singapore"
+ },
+ "Robertson Walk": null,
+ "Robinson 77 (Formerly SIA Building)": {
+  "lat": 1.277796,
+  "lng": 103.848479,
+  "label": "Robinson 77, 77, Robinson Road, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068896, Singapore"
+ },
+ "Robinson Centre": {
+  "lat": 1.27927,
+  "lng": 103.84935,
+  "label": "Robinson Centre, 61, Robinson Road, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068893, Singapore"
+ },
+ "Roxy Square": {
+  "lat": 1.304351,
+  "lng": 103.904061,
+  "label": "Roxy Square, 50, East Coast Road, Marine Parade, Central Region, Singapore, 428769, Singapore"
+ },
+ "Royal Plaza On Scotts": {
+  "lat": 1.306878,
+  "lng": 103.832158,
+  "label": "Royal Plaza on Scotts, 25, Scotts Road, Boulevard, Orchard, Central Region, Singapore, 228220, Singapore"
+ },
+ "Royal Selangor Pewter Museum ( Park at Clarke Quay)": null,
+ "Savoy Theatre": {
+  "lat": 1.347343,
+  "lng": 103.711936,
+  "label": "Savoy Theatre, 90, Boon Lay Place, Jurong West, West Region, Singapore, 649884, Singapore"
+ },
+ "Scape": {
+  "lat": 1.301047,
+  "lng": 103.835815,
+  "label": "SCAPE, Orchard Turn, Somerset, Orchard, Central Region, Singapore, 237978, Singapore"
+ },
+ "School of the Arts, Singapore (SOTA)": {
+  "lat": 1.29911,
+  "lng": 103.849002,
+  "label": "School of the Arts, Prinsep Street, Bras Basah, Museum, Central Region, Singapore, 227968, Singapore"
+ },
+ "Sembawang Shopping Centre": {
+  "lat": 1.441868,
+  "lng": 103.824931,
+  "label": "Sembawang Shopping Centre, 604, Sembawang Road, Sembawang Springs, Canberra, Sembawang, North Region, Singapore, 758459, Singapore"
+ },
+ "Sentosa (Beach and Imbiah car park)": {
+  "lat": 1.249689,
+  "lng": 103.829753,
+  "label": "Sentosa, Southern Islands, Central Region, Singapore"
+ },
+ "Sentosa (Tanjong & Palawan car park)": {
+  "lat": 1.249689,
+  "lng": 103.829753,
+  "label": "Sentosa, Southern Islands, Central Region, Singapore"
+ },
+ "Serene Centre": {
+  "lat": 1.322532,
+  "lng": 103.813691,
+  "label": "Serene Centre, 10, Jalan Serene, Tyersall, Tanglin, Central Region, Singapore, 258748, Singapore"
+ },
+ "SGX Centre": {
+  "lat": 1.279273,
+  "lng": 103.849819,
+  "label": "SGX Centre, McCallum Street, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068894, Singapore"
+ },
+ "Shangri-la Hotel": {
+  "lat": 1.311479,
+  "lng": 103.826445,
+  "label": "Shangri-La Hotel Singapore, 22, Orange Grove Road, Nassim, Tanglin, Central Region, Singapore, 258350, Singapore"
+ },
+ "Shaw Centre": {
+  "lat": 1.306251,
+  "lng": 103.831929,
+  "label": "Shaw Centre, 1, Scotts Road, Boulevard, Orchard, Central Region, Singapore, 228208, Singapore"
+ },
+ "Shaw House": {
+  "lat": 1.30583,
+  "lng": 103.831526,
+  "label": "Shaw House, 350, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238868, Singapore"
+ },
+ "Shaw Plaza": {
+  "lat": 1.324944,
+  "lng": 103.851147,
+  "label": "Shaw Plaza, 360, Balestier Road, Balestier, Whampoa, Novena, Central Region, Singapore, 329783, Singapore"
+ },
+ "Shenton House": {
+  "lat": 1.278571,
+  "lng": 103.850093,
+  "label": "Shenton House, 3, Shenton Way, Cecil, Civic District, Downtown Core, Central Region, Singapore, 068805, Singapore"
+ },
+ "Sheraton Towers Hotel": {
+  "lat": 1.312256,
+  "lng": 103.8364,
+  "label": "Sheraton Towers Singapore, 39, Scotts Road, Newton Circus, Newton, Central Region, Singapore, 228230, Singapore"
+ },
+ "Sheraton Towers Singapore": {
+  "lat": 1.312256,
+  "lng": 103.8364,
+  "label": "Sheraton Towers Singapore, 39, Scotts Road, Newton Circus, Newton, Central Region, Singapore, 228230, Singapore"
+ },
+ "Shrewsbury Road Off-Street": null,
+ "Sim Lim Square": {
+  "lat": 1.303033,
+  "lng": 103.853026,
+  "label": "Sim Lim Square, 1, Rochor Canal Road, Little India, Rochor, Central Region, Singapore, 188504, Singapore"
+ },
+ "Sim Lim Tower": {
+  "lat": 1.303945,
+  "lng": 103.854731,
+  "label": "Sim Lim Tower, Sungei Road, Little India, Rochor, Central Region, Singapore, 208787, Singapore"
+ },
+ "Singapore Art Museum": {
+  "lat": 1.271929,
+  "lng": 103.837102,
+  "label": "New Art Museum Singapore, 39, Keppel Road, Greater Southern Waterfront, HarbourFront, Bukit Merah, Central Region, Singapore, 089065, Singapore"
+ },
+ "Singapore Botanic Gardens": {
+  "lat": 1.314632,
+  "lng": 103.815615,
+  "label": "Singapore Botanic Gardens, 1, Central Region, Singapore, 259569, Singapore"
+ },
+ "Singapore City Gallery (URA centre)": {
+  "lat": 1.279502,
+  "lng": 103.84519,
+  "label": "Singapore City Gallery, 45, Maxwell Road, Maxwell, Civic District, Downtown Core, Central Region, Singapore, 069118, Singapore"
+ },
+ "Singapore Expo": {
+  "lat": 1.335233,
+  "lng": 103.959893,
+  "label": "Singapore Expo, Sunbird Avenue, Simei, Changi Business Park, Tampines, East Region, Singapore, 521169, Singapore"
+ },
+ "Singapore Flyer": {
+  "lat": 1.289438,
+  "lng": 103.86326,
+  "label": "Singapore Flyer, 30, Raffles Avenue, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039803, Singapore"
+ },
+ "Singapore General Hospital (Carpark C, E, G & I)": {
+  "lat": 1.279725,
+  "lng": 103.834639,
+  "label": "Singapore General Hospital, HarbourFront, Bukit Merah, Central Region, Singapore"
+ },
+ "Singapore General Hospital (Multi-Storey Carpark H)": {
+  "lat": 1.279725,
+  "lng": 103.834639,
+  "label": "Singapore General Hospital, HarbourFront, Bukit Merah, Central Region, Singapore"
+ },
+ "Singapore Land Tower": {
+  "lat": 1.284628,
+  "lng": 103.852043,
+  "label": "Singapore Land Tower, 50, Raffles Place, Civic District, Downtown Core, Central Region, Singapore, 048623, Singapore"
+ },
+ "Singapore Marriott Hotel": {
+  "lat": 1.305109,
+  "lng": 103.832877,
+  "label": "Singapore Marriott Tang Plaza Hotel, 320, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238865, Singapore"
+ },
+ "Singapore Mint Coin Gallery": null,
+ "Singapore Philatelic Museum": null,
+ "Singapore Post Centre": {
+  "lat": 1.318953,
+  "lng": 103.89479,
+  "label": "SingPost Centre, Eunos Avenue 3, Geylang East, Eunos, Geylang, Central Region, Singapore, 408600, Singapore"
+ },
+ "Singapore Science centre/Singapore Discovery Centre / Snow City": null,
+ "Singapore Shopping Centre": {
+  "lat": 1.298115,
+  "lng": 103.844111,
+  "label": "Singapore Shopping Centre, 190, Clemenceau Avenue, Dhoby Ghaut, Museum, Central Region, Singapore, 239924, Singapore"
+ },
+ "Singapore Turf Club (STC)": {
+  "lat": 1.421865,
+  "lng": 103.761281,
+  "label": "Singapore Turf Club, 1, Turf Club Avenue, Turf Club, Sungei Kadut, North Region, Singapore, 738078, Singapore"
+ },
+ "Singapore Zoological gardens/Night Safari": null,
+ "Six Battery Road": {
+  "lat": 1.285515,
+  "lng": 103.851839,
+  "label": "Six Battery Road, 6, Battery Road, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 049909, Singapore"
+ },
+ "Square 2": {
+  "lat": 1.320636,
+  "lng": 103.844187,
+  "label": "Square 2, 10, Sinaran Drive, Moulmein, Whampoa, Novena, Central Region, Singapore, 307506, Singapore"
+ },
+ "Starhub Centre": null,
+ "Sun Plaza": {
+  "lat": 1.448179,
+  "lng": 103.819506,
+  "label": "Sun Plaza, 30, Sembawang Drive, Sembawang Central, Senoko, Sembawang, North Region, Singapore, 757713, Singapore"
+ },
+ "Sungei Buloh Wetland Reserve": {
+  "lat": 1.444941,
+  "lng": 103.724287,
+  "label": "Sungei Buloh Wetland Reserve, 301, North Region, Singapore, 718925, Singapore"
+ },
+ "Sunshine Place": {
+  "lat": 1.377791,
+  "lng": 103.738921,
+  "label": "Sunshine Place, 475, Choa Chu Kang, West Region, Singapore, 680475, Singapore"
+ },
+ "Sunshine Plaza": {
+  "lat": 1.300357,
+  "lng": 103.850942,
+  "label": "Sunshine Plaza, 91, Bencoolen Street, Victoria, Little India, Rochor, Central Region, Singapore, 189652, Singapore"
+ },
+ "Suntec City": {
+  "lat": 1.294265,
+  "lng": 103.859188,
+  "label": "Suntec City, Civic District, Downtown Core, Central Region, Singapore, 038986, Singapore"
+ },
+ "Swissotel Merchant Court Hotel": null,
+ "Swissotel Stamford Hotel": {
+  "lat": 1.293626,
+  "lng": 103.853869,
+  "label": "Swissotel The Stamford, 2, Esplanade Xchange, City Hall, Civic District, Downtown Core, Central Region, Singapore, 189560, Singapore"
+ },
+ "Swissotel The Stamford Hotel": {
+  "lat": 1.293626,
+  "lng": 103.853869,
+  "label": "Swissotel The Stamford, 2, Esplanade Xchange, City Hall, Civic District, Downtown Core, Central Region, Singapore, 189560, Singapore"
+ },
+ "Tampines 1": {
+  "lat": 1.35422,
+  "lng": 103.945125,
+  "label": "Tampines 1, 10, Tampines Central 1, Tampines East, Tampines, East Region, Singapore, 529536, Singapore"
+ },
+ "Tampines Junction": {
+  "lat": 1.352306,
+  "lng": 103.941943,
+  "label": "Income at Tampines Junction, 300, Tampines Avenue 5, Tampines East, Tampines, East Region, Singapore, 529653, Singapore"
+ },
+ "Tampines Mall": {
+  "lat": 1.352522,
+  "lng": 103.944722,
+  "label": "Tampines Mall, 4, Tampines Central 5, Tampines East, Tampines, East Region, Singapore, 529509, Singapore"
+ },
+ "Tampines Plaza (Compaq Centre)": null,
+ "Tanglin Mall": {
+  "lat": 1.30482,
+  "lng": 103.823868,
+  "label": "Tanglin Mall, 163, Tanglin Road, Tanglin, Orchard, Central Region, Singapore, 247933, Singapore"
+ },
+ "Tanglin Shopping Centre": null,
+ "Tangs": {
+  "lat": 1.264908,
+  "lng": 103.821332,
+  "label": "Tangs, 1, Harbourfront Avenue, Maritime Square, HarbourFront, Bukit Merah, Central Region, Singapore, 098585, Singapore"
+ },
+ "Tanjong Katong Complex": {
+  "lat": 1.316486,
+  "lng": 103.894357,
+  "label": "Tanjong Katong Complex, 845, Geylang Road, Geylang East, Eunos, Geylang, Central Region, Singapore, 400845, Singapore"
+ },
+ "Telepark": {
+  "lat": 1.353288,
+  "lng": 103.942026,
+  "label": "Telepark, 5, Tampines Central 6, Tampines East, Tampines, East Region, Singapore, 529482, Singapore"
+ },
+ "The Adelphi": {
+  "lat": 1.291178,
+  "lng": 103.851395,
+  "label": "The Adelphi, North Bridge Road, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179803, Singapore"
+ },
+ "The Arts House (Park at New Parliament House)": {
+  "lat": 1.28867,
+  "lng": 103.851099,
+  "label": "The Arts House, 1, Old Parliament Lane, City Hall, Civic District, Downtown Core, Central Region, Singapore, 179429, Singapore"
+ },
+ "The Battle Box ( Park at Fort Canning": null,
+ "The Cathay": {
+  "lat": 1.299501,
+  "lng": 103.847681,
+  "label": "The Cathay, 2, Handy Road, Dhoby Ghaut, Museum, Central Region, Singapore, 229234, Singapore"
+ },
+ "The Centrepoint": {
+  "lat": 1.301863,
+  "lng": 103.839719,
+  "label": "The Centrepoint, 176, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238846, Singapore"
+ },
+ "The Clementi Mall": {
+  "lat": 1.314981,
+  "lng": 103.76447,
+  "label": "The Clementi Mall, 3155, Commonwealth Avenue West, Clementi Central, Clementi, West Region, Singapore, 129588, Singapore"
+ },
+ "The Concourse": {
+  "lat": 1.300868,
+  "lng": 103.861821,
+  "label": "The Concourse, 302, Beach Road, Nicoll, Civic District, Downtown Core, Central Region, Singapore, 199600, Singapore"
+ },
+ "The Corporate Office": null,
+ "The Esplanade": {
+  "lat": 1.289336,
+  "lng": 103.856847,
+  "label": "The Esplanade, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039802, Singapore"
+ },
+ "The Heeren": {
+  "lat": 1.302667,
+  "lng": 103.837389,
+  "label": "The Heeren, 260, Orchard Road, Somerset, Orchard, Central Region, Singapore, 238855, Singapore"
+ },
+ "The Metropolis": {
+  "lat": 1.305775,
+  "lng": 103.79162,
+  "label": "The Metropolis, Ghim Moh, Queenstown, Central Region, Singapore"
+ },
+ "The Ritz Carlton, Millenia Singapore": null,
+ "The Star Vista": {
+  "lat": 1.306832,
+  "lng": 103.788424,
+  "label": "The Star Vista, 1, Vista Exchange Green, One North, Ghim Moh, Queenstown, Central Region, Singapore, 138617, Singapore"
+ },
+ "The Verge": null,
+ "Thomson Plaza": {
+  "lat": 1.354598,
+  "lng": 103.830873,
+  "label": "Thomson Plaza, 301, Upper Thomson Road, Upper Thomson, Sin Ming, Bishan, Central Region, Singapore, 574408, Singapore"
+ },
+ "Tiong Bahru Plaza": {
+  "lat": 1.28636,
+  "lng": 103.827333,
+  "label": "Tiong Bahru Plaza, 302, Tiong Bahru Road, Tiong Bahru Station, Telok Blangah, Bukit Merah, Central Region, Singapore, 164019, Singapore"
+ },
+ "Toa Payoh HDB Hub": {
+  "lat": 1.331977,
+  "lng": 103.848517,
+  "label": "HDB Hub, 480, Lorong 6 Toa Payoh, Toa Payoh Central, Braddell, Toa Payoh, Central Region, Singapore, 310480, Singapore"
+ },
+ "Traders Hotel": null,
+ "TripleOne Somerset": {
+  "lat": 1.300217,
+  "lng": 103.83726,
+  "label": "TripleOne Somerset, 111, Somerset Road, Somerset, Orchard, Central Region, Singapore, 238164, Singapore"
+ },
+ "Turf City": {
+  "lat": 1.340898,
+  "lng": 103.794304,
+  "label": "Turf City, Turf Club Road, Swiss Club, Bukit Timah, Central Region, Singapore, 288001, Singapore"
+ },
+ "UE Square": {
+  "lat": 1.29215,
+  "lng": 103.84268,
+  "label": "UE Square, 83, Clemenceau Avenue, Robertson Quay, Singapore River, Central Region, Singapore, 239918, Singapore"
+ },
+ "Underwater World Singapore": null,
+ "United Square Shopping Mall": {
+  "lat": 1.317258,
+  "lng": 103.843601,
+  "label": "United Square, 101, Thomson Road, Moulmein, Whampoa, Novena, Central Region, Singapore, 307591, Singapore"
+ },
+ "UOB Plaza": {
+  "lat": 1.285403,
+  "lng": 103.850708,
+  "label": "UOB Plaza, 80, Raffles Place, Civic District, Downtown Core, Central Region, Singapore, 048624, Singapore"
+ },
+ "Valley Point": {
+  "lat": 1.293158,
+  "lng": 103.826502,
+  "label": "Valley Point, River Valley Road, Chatsworth, Tanglin, Central Region, Singapore, 248371, Singapore"
+ },
+ "Velocity @ Novena Square": {
+  "lat": 1.319798,
+  "lng": 103.844043,
+  "label": "Velocity @ Novena Square, 238, Thomson Road, Moulmein, Whampoa, Novena, Central Region, Singapore, 307683, Singapore"
+ },
+ "Vivocity": {
+  "lat": 1.264371,
+  "lng": 103.822954,
+  "label": "VivoCity, 1, Harbourfront Avenue, Maritime Square, HarbourFront, Bukit Merah, Central Region, Singapore, 098585, Singapore"
+ },
+ "West Coast Plaza (Ginza Plaza)": {
+  "lat": 1.303641,
+  "lng": 103.766014,
+  "label": "West Coast Plaza, 154, West Coast Road, Clementi Woods, Clementi, West Region, Singapore, 127371, Singapore"
+ },
+ "West Mall": {
+  "lat": 1.350077,
+  "lng": 103.749257,
+  "label": "West Mall, 1, Bukit Batok Central Link, Bukit Batok Central, Bukit Batok, West Region, Singapore, 658713, Singapore"
+ },
+ "Westgate": {
+  "lat": 1.334194,
+  "lng": 103.742867,
+  "label": "Westgate, 3, Gateway Drive, Jurong Gateway, Jurong East, West Region, Singapore, 608532, Singapore"
+ },
+ "Wheelock Place": null,
+ "White Sands Shopping Centre": {
+  "lat": 1.372496,
+  "lng": 103.949743,
+  "label": "White Sands, 1, Pasir Ris Central Street 3, Pasir Ris Central, Pasir Ris, East Region, Singapore, 518457, Singapore"
+ },
+ "Winsland House": {
+  "lat": 1.299852,
+  "lng": 103.840933,
+  "label": "Winsland House, Penang Road, Somerset, Orchard, Central Region, Singapore, 239518, Singapore"
+ },
+ "Wisma Atria": {
+  "lat": 1.303697,
+  "lng": 103.833288,
+  "label": "Wisma Atria, 435, Orchard Road, Boulevard, Orchard, Central Region, Singapore, 238877, Singapore"
+ },
+ "Yew Tee Point": {
+  "lat": 1.397148,
+  "lng": 103.74655,
+  "label": "Green Vegetarian inside Koufu food court Yew Tee Point - Basement  B1 (near Yew Tee MRT), 21, Choa Chu Kang North 6, Yew Tee, Choa Chu Kang, West Region, Singapore, 689578, Singapore"
+ },
+ "Yishun YS-ONE": {
+  "lat": 1.438875,
+  "lng": 103.841232,
+  "label": "YS-One, 1, Yishun Street 23, Northland, Yishun, North Region, Singapore, 768441, Singapore"
+ },
+ "York Hotel": {
+  "lat": 1.307261,
+  "lng": 103.835474,
+  "label": "York Hotel, 21, Mount Elizabeth, Boulevard, Orchard, Central Region, Singapore, 228516, Singapore"
+ }
+}
