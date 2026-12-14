@@ -26,8 +26,8 @@ export const STATIONS_PATH = 'public/data/stations.json';
 export const CACHE_DIR = 'data/raw/picks';
 export const OUT_PATH = 'public/data/picks.json';
 export const MAX_WALK = 10;
-/** Places whose typical spend per person is this much or more are left out. */
-export const MAX_SPEND = 80;
+/** Places whose typical spend per person is more than this are left out. */
+export const MAX_SPEND = 60;
 
 /** Typical spend per person: the middle of a "$20–30" range, or the "$100+" floor. */
 export function typicalSpend(cost: string | undefined): number | null {
@@ -170,7 +170,7 @@ export function buildPicks(
   const spots: { lat: number; lng: number }[] = [];
   const dropped: [string, Verdict][] = [];
   for (const p of source.places) {
-    if ((typicalSpend(p.cost) ?? 0) >= MAX_SPEND) {
+    if ((typicalSpend(p.cost) ?? 0) > MAX_SPEND) {
       dropped.push([p.name, 'too pricey']);
       continue;
     }
