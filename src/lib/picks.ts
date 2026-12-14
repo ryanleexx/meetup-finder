@@ -80,3 +80,23 @@ export function ratingText(p: Place): string {
 }
 
 export type { PickCategory };
+
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+
+/** Index into Pick.hours (Monday 0) of the current day in Singapore. */
+export function sgDayIndex(now = new Date()): number {
+  const sg = new Date(now.getTime() + 8 * 3600_000);
+  return (sg.getUTCDay() + 6) % 7;
+}
+
+/** "Today 11:30 am to 10 pm", "Closed today", or '' without hours. */
+export function todayText(p: Place, now = new Date()): string {
+  const h = p.hours?.[sgDayIndex(now)];
+  if (!h) return '';
+  return /^closed$/i.test(h) ? 'Closed today' : `Today ${h}`;
+}
+
+/** The week's hours, one line a day, for a tooltip. */
+export function weekText(p: Place): string {
+  return (p.hours ?? []).map((h, i) => `${DAYS[i]}: ${h}`).join('\n');
+}

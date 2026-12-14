@@ -54,6 +54,8 @@
 .food-meta { display: block; font-variant-numeric: tabular-nums; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .food-more { display: none; }
 .pick-cost { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.pick-hours { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: help; }
+.pick-hours.pick-closed { color: var(--danger); }
 .pick-try { color: var(--ink); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .pick-try em { font-style: normal; font-weight: 600; color: var(--amber); }
 .pick-why { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
@@ -84,7 +86,7 @@
   .food-list[data-more] { -webkit-mask-image: none; mask-image: none; }
   .food-item b { display: block; overflow: visible; }
   .pick-try, .pick-why { display: block; overflow: visible; }
-  .food-meta { white-space: normal; }
+  .food-meta, .pick-hours { white-space: normal; }
   .food-list:not(.food-all) .food-later { display: none; }
   .food-list:not(.food-all) .food-more { display: block; padding-top: 10px; }
   .food-more button {
