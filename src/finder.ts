@@ -9,6 +9,7 @@ import { loadNetwork } from './lib/network-data';
 import { loadStations } from './lib/stations';
 import type { Graph, Station } from './lib/types';
 import { createFoodList } from './food-list';
+import { renderParking } from './parking';
 import { createPicker, type Picker } from './picker';
 import { renderChoices, renderPanel, type PanelParts, type TripRow } from './results';
 import { createRoutesLayer, type DrawnFriend } from './routes-layer';
@@ -72,6 +73,7 @@ export function setUpFinder(map: L.Map): Finder {
   };
   const layer = createRoutesLayer(map);
   const food = createFoodList();
+  food.addTab({ id: 'parking', label: 'Parking', render: renderParking });
 
   let byId = new Map<string, Station>();
   let rule: Rule = 'max';

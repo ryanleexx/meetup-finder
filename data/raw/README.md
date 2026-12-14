@@ -57,3 +57,16 @@ Used by `npm run data:food` (`scripts/food.ts`) to write `public/data/food.json`
 #### Licence and attribution
 
 © OpenStreetMap contributors. The data is available under the Open Database Licence (ODbL) 1.0, https://www.openstreetmap.org/copyright. The site must show this credit wherever it shows the places.
+
+## Parking (`parking` spec)
+
+Used by `npm run data:parking` (`scripts/parking.ts`) to write `public/data/parking.json`.
+
+- `parking/HDBCarparkInformation.csv`: HDB Carpark Information (HDB), data.gov.sg dataset d_23f946fa557947f93a8043bbef41dd09, downloaded 2026-12-14. Positions in SVY21.
+- `parking/CarparkRates.csv`: Carpark Rates (LTA), data.gov.sg dataset d_9f6056bdb6b1dfba57f063593e4f34ae, downloaded 2026-12-14. The dataset was last updated June 2024, so some rates are out of date and some buildings have closed (see `EXCLUDE` in the script).
+- `parking/geocode.json`: each LTA carpark name looked up once with OpenStreetMap Nominatim (https://nominatim.openstreetmap.org), one request a second. Delete an entry to look it up again.
+- HDB rates ($0.60 / $1.20 per 30 min, caps) are from https://www.hdb.gov.sg/car-parks/shortterm-parking/electronic-parking, checked 2026-12-14.
+
+### Licence and attribution
+
+Contains information from HDB Carpark Information and Carpark Rates accessed on 14 December 2026 from data.gov.sg, made available under the Singapore Open Data Licence version 1.0. Building positions © OpenStreetMap contributors, ODbL 1.0.
