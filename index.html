@@ -52,9 +52,14 @@
   </section>
 
   <section id="food" class="panel food-panel" data-testid="food" aria-labelledby="food-h" hidden>
-    <h2 id="food-h" class="food-h" data-testid="food-heading">Places to eat</h2>
-    <ul class="food-list" data-testid="food-list" aria-labelledby="food-h"></ul>
+    <div class="food-top">
+      <h2 id="food-h" class="food-h" data-testid="food-heading">Nearby</h2>
+      <div class="food-tabs" role="tablist" aria-labelledby="food-h" data-testid="food-tabs"></div>
+      <select class="food-cuisine" data-testid="food-cuisine" aria-label="Cuisine" hidden></select>
+    </div>
     <p class="food-msg" hidden></p>
+    <ul class="food-list" data-testid="food-list" aria-labelledby="food-h"></ul>
+    <div class="food-extra" data-testid="food-extra" hidden></div>
   </section>
 
   <div id="map" aria-label="Map of Singapore with each friend's route"></div>

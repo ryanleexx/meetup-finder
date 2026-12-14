@@ -1,41 +1,67 @@
-/* Food panel. Desktop: one row of columns along the bottom, below the map's
-   open area, as in the mockup. Phones: a list after the results. */
-:root { --food-h: 140px; }
+/* "Near the station" panel. Desktop: a strip along the bottom, below the
+   map's open area: tabs on top, then one row of cards that scrolls sideways.
+   Phones: a list after the results. */
+:root { --food-h: 236px; }
 #food {
   left: 348px; right: 24px; bottom: 24px; height: var(--food-h);
-  padding: 14px 20px 8px; display: flex; flex-direction: column;
+  padding: 12px 20px 10px; display: flex; flex-direction: column;
 }
 #food[hidden] { display: none; }
+.food-top { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; min-width: 0; }
 .food-h {
   font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3);
-  margin-bottom: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 0 1 auto; min-width: 0;
 }
+.food-tabs { display: flex; gap: 4px; flex: 0 0 auto; overflow-x: auto; scrollbar-width: none; }
+.food-tab {
+  font: inherit; font-size: 12px; font-weight: 600; color: var(--ink-2); background: none; cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, .12); border-radius: 999px; padding: 4px 11px; white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.food-tab:hover { color: var(--ink); border-color: rgba(255, 255, 255, .25); }
+.food-tab[aria-selected="true"] { background: var(--ink); color: #0B1235; border-color: var(--ink); }
+.food-tab-n { margin-left: 5px; font-weight: 400; opacity: .7; font-variant-numeric: tabular-nums; }
+.food-cuisine {
+  margin-left: auto; font: inherit; font-size: 12px; color: var(--ink); background: rgba(5, 8, 26, .45);
+  border: 1px solid rgba(255, 255, 255, .15); border-radius: 8px; padding: 4px 8px; cursor: pointer;
+}
+.food-cuisine[hidden] { display: none; }
+.food-cuisine option { background: #0E1640; color: var(--ink); }
 .food-list {
-  list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(140px, 1fr);
+  list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr);
   flex: 1; min-height: 0; overflow-x: auto; overflow-y: hidden;
   scrollbar-width: thin; scrollbar-color: rgba(160, 180, 255, .25) transparent;
 }
+.food-list:has(.pick) { grid-auto-columns: 250px; }
 .food-list[hidden] { display: none; }
 .food-list[data-more] {
   -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
   mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
 }
-/* No places: the panel shrinks to the heading and the message. */
-#food:has(.food-list[hidden]) { height: auto; }
+.food-extra { flex: 1; min-height: 0; overflow: auto; }
+.food-extra[hidden] { display: none; }
+/* Nothing to list: the panel shrinks to the tabs and the message. */
+#food:has(.food-list[hidden]):has(.food-extra[hidden]) { height: auto; }
 .food-item {
   min-width: 0; padding: 2px 16px; border-left: 1px solid rgba(255, 255, 255, .1);
-  font-size: 12px; line-height: 1.45; color: var(--ink-2);
+  font-size: 12px; line-height: 1.45; color: var(--ink-2); display: flex; flex-direction: column; gap: 3px;
 }
 .food-item:first-child { border-left: 0; padding-left: 0; }
 .food-item b {
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
-  font-size: 14px; font-weight: 600; line-height: 1.3; color: var(--ink); margin-bottom: 2px; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden;
+  font-size: 14px; font-weight: 600; line-height: 1.3; color: var(--ink); overflow-wrap: anywhere;
 }
-.food-meta { display: block; font-variant-numeric: tabular-nums; }
-/* Desktop columns are narrow: kind and walk get a line each. */
-.food-meta > [data-testid] { display: block; }
-.food-dot { display: none; }
+.food-meta { display: block; font-variant-numeric: tabular-nums; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.food-more { display: none; }
+.pick-try { color: var(--ink); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.pick-try em { font-style: normal; font-weight: 600; color: var(--amber); }
+.pick-why { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.pick-links { margin-top: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink-3); }
+.pick-links a { color: var(--ink-2); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .25); text-underline-offset: 2px; }
+.pick-links a:hover { color: var(--ink); }
+.pick-links a.pick-rating { color: var(--amber); text-decoration: none; font-weight: 600; }
 .food-msg { font-size: 13px; color: var(--ink-2); line-height: 1.45; }
+.food-msg[data-testid="food-fallback"] { font-size: 12px; color: var(--ink-3); margin: 0 0 6px; }
 .food-msg[data-testid="food-error"] { color: var(--danger); }
 
 @media (min-width: 861px) {
@@ -48,12 +74,20 @@
 
 @media (max-width: 860px) {
   #food { position: static; order: 3; height: auto; padding: 16px; }
-  .food-list { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); overflow: visible; }
+  .food-top { flex-wrap: wrap; gap: 10px; }
+  .food-h { flex-basis: 100%; }
+  .food-tabs { flex: 1 1 auto; }
+  .food-list, .food-list:has(.pick) { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); overflow: visible; }
   .food-item { border-left: 0; border-top: 1px solid rgba(255, 255, 255, .1); padding: 10px 0; }
   .food-item:first-child { border-top: 0; padding-top: 0; }
   .food-list[data-more] { -webkit-mask-image: none; mask-image: none; }
   .food-item b { display: block; overflow: visible; }
-  /* Phones have room for kind and walk on one line. */
-  .food-meta > [data-testid] { display: inline; }
-  .food-dot { display: inline; }
+  .pick-try, .pick-why { display: block; overflow: visible; }
+  .food-meta { white-space: normal; }
+  .food-list:not(.food-all) .food-later { display: none; }
+  .food-list:not(.food-all) .food-more { display: block; padding-top: 10px; }
+  .food-more button {
+    font: inherit; font-size: 13px; font-weight: 600; color: var(--ink); background: none; cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, .15); border-radius: 8px; padding: 8px 12px; width: 100%;
+  }
 }
