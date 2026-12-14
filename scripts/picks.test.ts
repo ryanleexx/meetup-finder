@@ -31,3 +31,14 @@ describe('picks build', () => {
     expect(file.places[0].maps).toMatch(/^https:\/\/www\.google\.com\/maps\/search\//);
   });
 });
+
+describe('typicalSpend', () => {
+  it('takes the middle of a range, or the floor of an open one', async () => {
+    const { typicalSpend, MAX_SPEND } = await import('./picks');
+    expect(typicalSpend('$20–30')).toBe(25);
+    expect(typicalSpend('$100+')).toBe(100);
+    expect(typicalSpend(undefined)).toBeNull();
+    expect(typicalSpend('$50–100')! < MAX_SPEND).toBe(true);
+    expect(typicalSpend('$60–100')! >= MAX_SPEND).toBe(true);
+  });
+});

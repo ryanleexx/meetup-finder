@@ -26,6 +26,15 @@ export const STATIONS_PATH = 'public/data/stations.json';
 export const CACHE_DIR = 'data/raw/picks';
 export const OUT_PATH = 'public/data/picks.json';
 export const MAX_WALK = 10;
+/** Places whose typical spend per person is this much or more are left out. */
+export const MAX_SPEND = 80;
+
+/** Typical spend per person: the middle of a "$20–30" range, or the "$100+" floor. */
+export function typicalSpend(cost: string | undefined): number | null {
+  const n = (cost ?? '').match(/\d+(?:\.\d+)?/g)?.map(Number) ?? [];
+  if (n.length === 0) return null;
+  return n.reduce((a, b) => a + b, 0) / n.length;
+}
 export const MIN_RATING = 4.2;
 export const MIN_REVIEWS = 150;
 /** Sources that take no payment for a listing. */
@@ -138,7 +147,7 @@ export async function lookUp(p: SourcePlace, key: string, cacheDir = CACHE_DIR):
   return null;
 }
 
-export type Verdict = 'kept' | 'closed' | 'low rating' | 'few reviews' | 'not on Google';
+export type Verdict = 'kept' | 'closed' | 'low rating' | 'few reviews' | 'not on Google' | 'too pricey';
 
 /** Whether a place stays, given its Google match. */
 export function judge(p: SourcePlace, g: GoogleMatch | null): Verdict {
@@ -161,6 +170,10 @@ export function buildPicks(
   const spots: { lat: number; lng: number }[] = [];
   const dropped: [string, Verdict][] = [];
   for (const p of source.places) {
+    if ((typicalSpend(p.cost) ?? 0) >= MAX_SPEND) {
+      dropped.push([p.name, 'too pricey']);
+      continue;
+    }
     const g = google ? (google.get(p.name) ?? null) : null;
     if (google) {
       const verdict = judge(p, g);
