@@ -3,7 +3,7 @@ import { buildPicks, judge, sameName, walkMinutes, type SourcePlace } from './pi
 
 const place = (over: Partial<SourcePlace> = {}): SourcePlace => ({
   name: 'Tian Tian Hainanese Chicken Rice', cat: 'food', cuisine: 'Local', kind: 'Hawker', try: 'Chicken rice',
-  why: 'x', where: 'Maxwell Food Centre', price: '$', src: 'eb-x', lat: 1.28035, lng: 103.84474, ...over,
+  why: 'x', where: 'Maxwell Food Centre', price: '$', cost: '$5–8', src: 'eb-x', lat: 1.28035, lng: 103.84474, ...over,
 });
 
 describe('picks build', () => {

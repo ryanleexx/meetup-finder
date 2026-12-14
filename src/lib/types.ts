@@ -124,6 +124,8 @@ export interface Pick {
   where: string;
   /** "$" to "$$$$". */
   price: string;
+  /** Estimated spend per person, e.g. "$5–8". */
+  cost: string;
   /** Key into PicksFile.sources. */
   src: string;
   /** Google rating and number of reviews, when checked against Google Places. */

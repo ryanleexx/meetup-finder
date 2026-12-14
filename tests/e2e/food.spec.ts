@@ -48,6 +48,7 @@ async function expectFoodFor(page: Page, stationId: string, stationName: string)
     await expect(items.getByTestId('food-name')).toHaveText(picks.map((p) => p.name));
     await expect(items.getByTestId('food-walk')).toHaveText(picks.map((p) => `${p.walk} min walk`));
     await expect(items.getByTestId('food-try')).toHaveText(picks.map((p) => `Try ${p.try}`));
+    await expect(items.getByTestId('food-cost')).toHaveText(picks.map((p) => `${p.price} · ${p.cost} pp`));
   } else {
     const places = FOOD.stations[stationId];
     expect(places.length, `${stationId} has places in food.json`).toBeGreaterThan(0);

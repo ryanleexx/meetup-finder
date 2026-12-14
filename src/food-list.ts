@@ -147,7 +147,12 @@ export function createFoodList(): FoodList {
     meta.className = 'food-meta';
     const kind = document.createElement('span');
     kind.dataset.testid = 'food-kind';
-    kind.textContent = `${p.place.cuisine} · ${p.place.kind} · ${p.place.price}`;
+    kind.textContent = `${p.place.cuisine} · ${p.place.kind}`;
+    const cost = document.createElement('span');
+    cost.className = 'pick-cost';
+    cost.dataset.testid = 'food-cost';
+    cost.textContent = `${p.place.price} · ${p.place.cost} pp`;
+    cost.title = 'Estimated spend per person';
     const walk = document.createElement('span');
     walk.dataset.testid = 'food-walk';
     walk.textContent = `${p.walkMinutes} min walk`;
@@ -169,7 +174,7 @@ export function createFoodList(): FoodList {
     if (rating) maps.classList.add('pick-rating');
     links.append(maps);
     if (p.source) links.append(dot(), link(p.source.url, p.source.name, 'food-source'));
-    li.append(name, meta, tryEl, why, links);
+    li.append(name, meta, cost, tryEl, why, links);
     return li;
   }
 
