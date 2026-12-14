@@ -13,7 +13,8 @@
     "data:stations": "tsx scripts/stations.ts",
     "data:gtfs": "tsx scripts/gtfs.ts",
     "data:network": "tsx scripts/network.ts",
-    "data:food": "tsx scripts/food.ts"
+    "data:food": "tsx scripts/food.ts",
+    "data:picks": "tsx scripts/picks.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4"

@@ -104,3 +104,42 @@ export interface FoodFile {
   generated: string;
   stations: Record<string, FoodPlace[]>;
 }
+
+/** Tabs of hand-picked places. */
+export type PickCategory = 'food' | 'dessert' | 'drinks' | 'bars';
+
+/** One hand-picked place, in public/data/picks.json. */
+export interface Pick {
+  name: string;
+  cat: PickCategory;
+  /** E.g. "Japanese", "Local", "Malay". The Food tab filters on it. */
+  cuisine: string;
+  /** E.g. "Hawker", "Restaurant", "Bar". */
+  kind: string;
+  /** The dish or drink to order. */
+  try: string;
+  /** One line on why it is worth the trip. */
+  why: string;
+  /** Short address, e.g. "Maxwell Food Centre #01-10". */
+  where: string;
+  /** "$" to "$$$$". */
+  price: string;
+  /** Key into PicksFile.sources. */
+  src: string;
+  /** Google rating and number of reviews, when checked against Google Places. */
+  rating?: number;
+  reviews?: number;
+  /** Link to the place on Google Maps. */
+  maps: string;
+}
+
+/** public/data/picks.json */
+export interface PicksFile {
+  generated: string;
+  /** Date the Google ratings were read, or '' when they were not. */
+  googleChecked: string;
+  sources: Record<string, { name: string; url: string }>;
+  places: Pick[];
+  /** For each station with picks: [index into places, walking minutes], nearest first. */
+  stations: Record<string, [number, number][]>;
+}
