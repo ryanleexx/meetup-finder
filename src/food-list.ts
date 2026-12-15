@@ -11,7 +11,7 @@
 import './food.css';
 import { foodFor, kindLabel, walkText } from './lib/food';
 import { cuisinesOf, filterPicks, picksFor, ratingText, todayText, weekText, type NearPick } from './lib/picks';
-import type { PickCategory } from './lib/types';
+import type { PickTab } from './lib/picks';
 
 export interface Station {
   id: string;
@@ -34,8 +34,9 @@ export interface FoodList {
   addTab(tab: ExtraTab): void;
 }
 
-const BUILT_IN: { id: PickCategory; label: string }[] = [
+const BUILT_IN: { id: PickTab; label: string }[] = [
   { id: 'food', label: 'Food' },
+  { id: 'western', label: 'Western' },
   { id: 'fancy', label: 'Fancy' },
   { id: 'dessert', label: 'Dessert' },
   { id: 'drinks', label: 'Drinks' },
@@ -49,8 +50,9 @@ const PRICE_NOTE =
 /** Cards a phone shows before "Show more". */
 const PHONE_FIRST = 5;
 
-const EMPTY: Record<PickCategory, string> = {
+const EMPTY: Record<PickTab, string> = {
   food: 'No places to eat found nearby.',
+  western: 'No Western picks near this station yet.',
   fancy: 'No fancy picks ($60–100 per person) near this station yet.',
   dessert: 'No dessert picks near this station yet.',
   drinks: 'No bubble tea or coffee picks near this station yet.',
@@ -111,7 +113,7 @@ export function createFoodList(): FoodList {
         b.dataset.tab = t.id;
         b.dataset.testid = `food-tab-${t.id}`;
         b.textContent = t.label;
-        const count = BUILT_IN.some((x) => x.id === t.id) ? filterPicks(picks, t.id as PickCategory).length : -1;
+        const count = BUILT_IN.some((x) => x.id === t.id) ? filterPicks(picks, t.id as PickTab).length : -1;
         if (count > 0) {
           const n = document.createElement('span');
           n.className = 'food-tab-n';
@@ -238,7 +240,7 @@ export function createFoodList(): FoodList {
       return;
     }
     extraBox!.hidden = true;
-    const shown = filterPicks(picks, tab as PickCategory, cuisine);
+    const shown = filterPicks(picks, tab as PickTab, cuisine);
     if (shown.length > 0 || tab !== 'food') {
       const items = shown.map(card);
       // Phones show a short list first, so the page stays tidy.
@@ -257,7 +259,7 @@ export function createFoodList(): FoodList {
       list!.classList.remove('food-all');
       list!.replaceChildren(...items);
       list!.hidden = shown.length === 0;
-      if (shown.length === 0) setMessage(EMPTY[tab as PickCategory], 'food-empty');
+      if (shown.length === 0) setMessage(EMPTY[tab as PickTab], 'food-empty');
       else setMessage(PRICE_NOTE, 'food-note');
       list!.scrollLeft = 0;
       markOverflow();
@@ -296,7 +298,7 @@ export function createFoodList(): FoodList {
           if (current !== next.id) return;
           section.removeAttribute('aria-busy');
           picks = found;
-          if (!extras.some((t) => t.id === tab) && tab !== 'food' && filterPicks(found, tab as PickCategory).length === 0) {
+          if (!extras.some((t) => t.id === tab) && tab !== 'food' && filterPicks(found, tab as PickTab).length === 0) {
             tab = 'food';
           }
           cuisine = '';

@@ -31,7 +31,7 @@ describe('createPickSource', () => {
     expect(f).toHaveBeenCalledTimes(1);
   });
   it('returns [] for a station with no picks, and retries after a failed load', async () => {
-    expect(await createPickSource('x', fakeFetch()).picksFor('tuas-link')).toEqual([]);
+    expect(await createPickSource('x', fakeFetch()).picksFor('gul-circle')).toEqual([]);
     const bad = createPickSource('x', fakeFetch(false));
     await expect(bad.picksFor('maxwell')).rejects.toThrow('HTTP 404');
   });
@@ -45,6 +45,9 @@ describe('cuisinesOf and filterPicks', () => {
     expect(cuisines.indexOf('Japanese')).toBe(0);
     expect(filterPicks(near, 'food', 'Japanese').every((p) => p.place.cuisine === 'Japanese')).toBe(true);
     expect(filterPicks(near, 'bars').every((p) => p.place.cat === 'bars')).toBe(true);
+    const western = filterPicks(near, 'western');
+    expect(western.every((p) => p.place.cat === 'food' && p.place.cuisine === 'Western')).toBe(true);
+    expect(western.length).toBe(food.filter((p) => p.place.cuisine === 'Western').length);
   });
 });
 

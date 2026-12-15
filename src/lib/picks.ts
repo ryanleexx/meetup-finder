@@ -68,8 +68,18 @@ export function cuisinesOf(picks: NearPick[]): string[] {
 }
 
 /** The picks in one tab, optionally of one cuisine ('' for all). */
-export function filterPicks(picks: NearPick[], cat: PickCategory, cuisine = ''): NearPick[] {
-  return picks.filter((p) => p.place.cat === cat && (cuisine === '' || p.place.cuisine === cuisine));
+/** Cuisines the Western tab shows. They stay in the Food tab too. */
+export const WESTERN_CUISINES = ['Western'];
+
+/** A tab of picks: a category, or Western (food in WESTERN_CUISINES). */
+export type PickTab = PickCategory | 'western';
+
+export function filterPicks(picks: NearPick[], tab: PickTab, cuisine = ''): NearPick[] {
+  const inTab =
+    tab === 'western'
+      ? (p: NearPick) => p.place.cat === 'food' && WESTERN_CUISINES.includes(p.place.cuisine)
+      : (p: NearPick) => p.place.cat === tab;
+  return picks.filter((p) => inTab(p) && (cuisine === '' || p.place.cuisine === cuisine));
 }
 
 /** "★ 4.5 · 1.2k reviews", or '' when there is no rating. */
