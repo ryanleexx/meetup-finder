@@ -26,6 +26,17 @@ export const STATIONS_PATH = 'public/data/stations.json';
 export const CACHE_DIR = 'data/raw/picks';
 export const OUT_PATH = 'public/data/picks.json';
 export const MAX_WALK = 10;
+/** Places whose typical spend per person is more than this go in the Fancy tab. */
+export const MAX_SPEND = 60;
+/** Places whose typical spend per person is more than this are left out. */
+export const MAX_FANCY = 100;
+
+/** Typical spend per person: the middle of a "$20–30" range, or the "$100+" floor. */
+export function typicalSpend(cost: string | undefined): number | null {
+  const n = (cost ?? '').match(/\d+(?:\.\d+)?/g)?.map(Number) ?? [];
+  if (n.length === 0) return null;
+  return n.reduce((a, b) => a + b, 0) / n.length;
+}
 export const MIN_RATING = 4.2;
 export const MIN_REVIEWS = 150;
 /** Sources that take no payment for a listing. */
@@ -138,7 +149,7 @@ export async function lookUp(p: SourcePlace, key: string, cacheDir = CACHE_DIR):
   return null;
 }
 
-export type Verdict = 'kept' | 'closed' | 'low rating' | 'few reviews' | 'not on Google';
+export type Verdict = 'kept' | 'closed' | 'low rating' | 'few reviews' | 'not on Google' | 'too pricey';
 
 /** Whether a place stays, given its Google match. */
 export function judge(p: SourcePlace, g: GoogleMatch | null): Verdict {
@@ -149,7 +160,7 @@ export function judge(p: SourcePlace, g: GoogleMatch | null): Verdict {
   return 'kept';
 }
 
-const CAT_ORDER: PickCategory[] = ['food', 'dessert', 'drinks', 'bars'];
+const CAT_ORDER: PickCategory[] = ['food', 'fancy', 'dessert', 'drinks', 'bars'];
 
 export function buildPicks(
   source: SourceFile,
@@ -161,6 +172,12 @@ export function buildPicks(
   const spots: { lat: number; lng: number }[] = [];
   const dropped: [string, Verdict][] = [];
   for (const p of source.places) {
+    const spend = typicalSpend(p.cost) ?? 0;
+    // "$100+" is open-ended, so it counts as over $100.
+    if (spend > MAX_FANCY || (spend >= MAX_FANCY && p.cost?.endsWith('+'))) {
+      dropped.push([p.name, 'too pricey']);
+      continue;
+    }
     const g = google ? (google.get(p.name) ?? null) : null;
     if (google) {
       const verdict = judge(p, g);
@@ -171,6 +188,7 @@ export function buildPicks(
     }
     const { lat, lng, ...rest } = p;
     const pick: Pick = { ...rest, maps: g?.maps ?? p.maps ?? mapsSearchUrl(p) };
+    if (spend > MAX_SPEND) pick.cat = 'fancy';
     if (g?.rating !== undefined && (g.reviews ?? 0) > 0) {
       pick.rating = g.rating;
       pick.reviews = g.reviews;
@@ -186,11 +204,12 @@ export function buildPicks(
       if (w <= MAX_WALK) near.push([i, w]);
     });
     if (near.length === 0) continue;
-    // Better-rated first within a category, then nearer.
+    // Nearest first within a category; the better rating breaks a tie.
     near.sort(
       (a, b) =>
         CAT_ORDER.indexOf(places[a[0]].cat) - CAT_ORDER.indexOf(places[b[0]].cat) ||
-        score(places[b[0]], b[1]) - score(places[a[0]], a[1]),
+        a[1] - b[1] ||
+        (places[b[0]].rating ?? 4.3) - (places[a[0]].rating ?? 4.3),
     );
     byStation[s.id] = near;
   }
@@ -198,11 +217,6 @@ export function buildPicks(
     file: { generated: today, googleChecked: google ? today : '', sources: source.sources, places, stations: byStation },
     dropped,
   };
-}
-
-/** Rank: highest Google rating first; the shorter walk breaks a tie. */
-function score(p: Pick, walk: number): number {
-  return (p.rating ?? 4.3) * 100 - walk;
 }
 
 async function main(): Promise<void> {

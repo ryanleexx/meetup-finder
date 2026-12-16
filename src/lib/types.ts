@@ -106,7 +106,7 @@ export interface FoodFile {
 }
 
 /** Tabs of hand-picked places. */
-export type PickCategory = 'food' | 'dessert' | 'drinks' | 'bars';
+export type PickCategory = 'food' | 'fancy' | 'dessert' | 'drinks' | 'bars';
 
 /** One hand-picked place, in public/data/picks.json. */
 export interface Pick {

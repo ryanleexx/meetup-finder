@@ -11,7 +11,7 @@
 import './food.css';
 import { foodFor, kindLabel, walkText } from './lib/food';
 import { cuisinesOf, filterPicks, picksFor, ratingText, todayText, weekText, type NearPick } from './lib/picks';
-import type { PickCategory } from './lib/types';
+import type { PickTab } from './lib/picks';
 
 export interface Station {
   id: string;
@@ -34,18 +34,26 @@ export interface FoodList {
   addTab(tab: ExtraTab): void;
 }
 
-const BUILT_IN: { id: PickCategory; label: string }[] = [
+const BUILT_IN: { id: PickTab; label: string }[] = [
   { id: 'food', label: 'Food' },
+  { id: 'western', label: 'Western' },
+  { id: 'fancy', label: 'Fancy' },
   { id: 'dessert', label: 'Dessert' },
   { id: 'drinks', label: 'Drinks' },
   { id: 'bars', label: 'Bars' },
 ];
 
+/** Shown above the picks: how the list is ordered and what the prices mean. */
+const PRICE_NOTE =
+  'Nearest first. Prices are what Google reviewers say they spent per person. Sit-down restaurants may add 10% service charge and 9% GST; hawker stalls do not.';
+
 /** Cards a phone shows before "Show more". */
 const PHONE_FIRST = 5;
 
-const EMPTY: Record<PickCategory, string> = {
+const EMPTY: Record<PickTab, string> = {
   food: 'No places to eat found nearby.',
+  western: 'No Western picks near this station yet.',
+  fancy: 'No fancy picks ($60–100 per person) near this station yet.',
   dessert: 'No dessert picks near this station yet.',
   drinks: 'No bubble tea or coffee picks near this station yet.',
   bars: 'No bar picks near this station yet.',
@@ -92,7 +100,10 @@ export function createFoodList(): FoodList {
   new ResizeObserver(markOverflow).observe(list);
 
   function drawTabs(): void {
-    const all = [...BUILT_IN, ...extras];
+    // Few stations have fancy places, so that tab only shows where there are some.
+    const all = [...BUILT_IN, ...extras].filter(
+      (t) => t.id !== 'fancy' || tab === 'fancy' || filterPicks(picks, 'fancy').length > 0,
+    );
     tabsEl!.replaceChildren(
       ...all.map((t) => {
         const b = document.createElement('button');
@@ -102,7 +113,7 @@ export function createFoodList(): FoodList {
         b.dataset.tab = t.id;
         b.dataset.testid = `food-tab-${t.id}`;
         b.textContent = t.label;
-        const count = BUILT_IN.some((x) => x.id === t.id) ? filterPicks(picks, t.id as PickCategory).length : -1;
+        const count = BUILT_IN.some((x) => x.id === t.id) ? filterPicks(picks, t.id as PickTab).length : -1;
         if (count > 0) {
           const n = document.createElement('span');
           n.className = 'food-tab-n';
@@ -153,7 +164,7 @@ export function createFoodList(): FoodList {
     cost.dataset.testid = 'food-cost';
     cost.textContent = [p.place.price, p.place.cost && `${p.place.cost} pp`].filter(Boolean).join(' · ');
     cost.hidden = cost.textContent === '';
-    cost.title = 'Estimated spend per person';
+    cost.title = 'Spend per person, as Google reviewers report it';
     const walk = document.createElement('span');
     walk.dataset.testid = 'food-walk';
     walk.textContent = `${p.walkMinutes} min walk`;
@@ -229,7 +240,7 @@ export function createFoodList(): FoodList {
       return;
     }
     extraBox!.hidden = true;
-    const shown = filterPicks(picks, tab as PickCategory, cuisine);
+    const shown = filterPicks(picks, tab as PickTab, cuisine);
     if (shown.length > 0 || tab !== 'food') {
       const items = shown.map(card);
       // Phones show a short list first, so the page stays tidy.
@@ -248,7 +259,8 @@ export function createFoodList(): FoodList {
       list!.classList.remove('food-all');
       list!.replaceChildren(...items);
       list!.hidden = shown.length === 0;
-      setMessage(shown.length === 0 ? EMPTY[tab as PickCategory] : '', shown.length === 0 ? 'food-empty' : null);
+      if (shown.length === 0) setMessage(EMPTY[tab as PickTab], 'food-empty');
+      else setMessage(PRICE_NOTE, 'food-note');
       list!.scrollLeft = 0;
       markOverflow();
       return;
@@ -286,7 +298,7 @@ export function createFoodList(): FoodList {
           if (current !== next.id) return;
           section.removeAttribute('aria-busy');
           picks = found;
-          if (!extras.some((t) => t.id === tab) && tab !== 'food' && filterPicks(found, tab as PickCategory).length === 0) {
+          if (!extras.some((t) => t.id === tab) && tab !== 'food' && filterPicks(found, tab as PickTab).length === 0) {
             tab = 'food';
           }
           cuisine = '';
